@@ -1,7 +1,7 @@
 {
   "defaults": {
     "sets": 3,
-    "reps": { "ar": "١٠–١٢", "en": "10–12" }
+    "reps": { "ar": "١٠–١٥", "en": "10–15" }
   },
   "machines": {
     "4329N": {
@@ -273,7 +273,6 @@
   "days": [
     {
       "id": "d1",
-      "weekday": 1,
       "title": { "ar": "اليوم ١ – صدر + زند خلفي", "en": "Day 1 – Chest + Triceps" },
       "short": { "ar": "صدر + زند خلفي", "en": "Chest + Triceps" },
       "de": "Brust + Trizeps",
@@ -285,6 +284,7 @@
               "id": "d1-incline-press",
               "name": { "ar": "همر صدر مائل", "en": "Incline chest press (machine)" },
               "de": "Schrägbankdrücken (Maschine)",
+              "reps": { "ar": "٦–١٠", "en": "6–10" },
               "machine": "4329N",
               "setup": {
                 "ar": "عدّل المقعد (٧ درجات) لحتى تكون المسكات بمستوى أعلى الصدر، تحت الترقوة بشوي. دوس عالدعسة (Einstiegshilfe) لتجيب المسكات لقدام، امسكها، وبعدين شيل رجلك. ضهرك وراسك لازقين بالمسند.",
@@ -328,6 +328,7 @@
               "id": "d1-chest-press",
               "name": { "ar": "صدر مسطح ماشين", "en": "Seated chest press" },
               "de": "Brustpresse",
+              "reps": { "ar": "٦–١٠", "en": "6–10" },
               "note": {
                 "ar": "غيث بيحب هالجهاز كتير – أقوى من الهمر العادي. رح يبعت صورته لتلاقوه.",
                 "en": "Ghaith loves this machine – stronger than the regular hammer press. He'll send a photo so you can find it."
@@ -558,165 +559,114 @@
                 "videoQuery": "overhead triceps extension machine how to",
                 "videoId": ""
               }
-            },
+            }
+          ]
+        },
+        {
+          "name": { "ar": "الكتف", "en": "Shoulders" },
+          "exercises": [
             {
-              "id": "d1-single-arm-pushdown",
-              "name": { "ar": "كبس يد واحدة", "en": "Single-arm triceps pushdown" },
-              "de": "Einarmiges Trizepsdrücken",
+              "id": "d3-lateral-raise",
+              "name": { "ar": "دنبل جانبي", "en": "Lateral raise" },
+              "de": "Seitheben",
+              "reps": { "ar": "١٢–١٥", "en": "12–15" },
               "note": {
-                "ar": "فك أي راسية عن الآلة، امسك الكيبل من <b>فوق</b>، والعب كل إيد لحالها – بالضبط عكس المطرقة.",
-                "en": "Remove any attachment, grab the cable itself from the <b>top</b>, and work each arm on its own – the exact opposite of the hammer curl."
+                "ar": "إذا في ماشين إلها أحسن وأحسن، وإذا لا بالدنابل.",
+                "en": "Even better on a machine if there is one, otherwise with dumbbells."
               },
-              "machine": "4004",
+              "machine": "3050",
               "setup": {
-                "ar": "البكرة لفوق وبدون راسية – امسك طابة الكيبل بإيدك. الكوع ثابت جنب الخصر وكبّس لتحت.",
-                "en": "Pulley at the top, no attachment – hold the cable end. Elbow fixed at your side, push down."
+                "ar": "عدّل المقعد لحتى يكون الكتف عند محور الجهاز. المسكات بتتحرك لتلحق طول إيدك.",
+                "en": "Set the seat so your shoulders line up with the pivot. The handles move to fit your arm length."
               },
               "coach": {
                 "ar": [
-                  "ابدأ بالإيد الأضعف، وخلي التانية تعمل نفس عدد العدات.",
-                  "لف الكف لتحت شوي بالآخر لعصرة أقوى.",
-                  "وزن خفيف وحركة نظيفة – هاد تمرين تشطيب."
+                  "قود الحركة بالكوع، مو بالإيد – تخيل إنك عم تدفش الحيط لبرا.",
+                  "اطلع لمستوى الكتف بس، ونزّل ببطء.",
+                  "هاد تمرين عدات عالية: لو ١٢ صاروا سهلين روح لـ ١٥ قبل ما تزيد وزن."
                 ],
                 "en": [
-                  "Start with your weaker arm; match the reps on the other side.",
-                  "Turn the palm down slightly at the bottom for a harder squeeze.",
-                  "Light and clean – this is a finisher."
+                  "Lead with the elbows, not the hands – imagine pushing the walls out.",
+                  "Raise to shoulder height only, lower slowly.",
+                  "This one likes high reps: when 12 is easy, go to 15 before adding weight."
                 ]
               },
               "avoid": {
-                "ar": ["تلف جسمك لتساعد", "الكوع بيطلع لقدام"],
-                "en": ["Twisting your torso to help", "Elbow drifting forward"]
+                "ar": ["تهز كتافك لفوق (الرقبة بتشتغل)", "تتمرجح"],
+                "en": ["Shrugging (traps take over)", "Swinging"]
               },
-              "videoQuery": "single arm cable triceps pushdown no handle",
-              "videoId": "a_8e4qUrxUk",
+              "videoQuery": "lateral raise machine how to",
+              "videoId": "NNAs8jx_zJI",
               "alt": {
-                "name": { "ar": "جهاز الزند الخلفي", "en": "Triceps extension machine" },
-                "de": "Trizepsmaschine",
-                "machine": "3011",
+                "name": { "ar": "رفع جانبي بالكيبل بإيد وحدة", "en": "Single-arm cable lateral raise" },
+                "de": "Seitheben am Kabelzug einarmig",
+                "machine": "4004",
                 "setup": {
-                  "ar": "عدّل المسند والمقعد لحتى يكون الكوع عند محور الجهاز والعضد عالمخدة. افرد لتحت واعصر.",
-                  "en": "Adjust back pad and seat so your elbow is at the pivot, upper arm on the pad. Extend and squeeze."
+                  "ar": "البكرة لتحت، اوقف بجنب الجهاز وامسك الكيبل بالإيد البعيدة. ارفع لجنب لمستوى الكتف.",
+                  "en": "Pulley low, stand side-on and hold the cable in the far hand. Raise out to shoulder height."
                 },
                 "why": {
-                  "ar": "عزل كامل للزند الخلفي إذا الكيبل كله مشغول.",
-                  "en": "Full triceps isolation when every cable is taken."
+                  "ar": "الكيبل بيعطي شد من أول الحركة – أحسن من الدنابل.",
+                  "en": "Cables load the very start of the movement – better than dumbbells."
                 },
-                "videoQuery": "triceps extension machine how to",
+                "videoQuery": "single arm cable lateral raise how to",
+                "videoId": "J-6uEOkYAKM"
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "البطن", "en": "Abs" },
+          "exercises": [
+            {
+              "id": "d1-cable-crunch",
+              "name": { "ar": "كرنش بالكيبل", "en": "Cable crunch" },
+              "de": "Kabel-Crunch kniend",
+              "sets": 3,
+              "reps": { "ar": "١٢–١٥", "en": "12–15" },
+              "machine": "4004",
+              "setup": {
+                "ar": "حط الحبل عالبكرة الفوقانية، اركع قدام الجهاز وامسك الحبل جنب راسك. لفّ ضهرك لتحت وقرّب الكوعين من ركبك.",
+                "en": "Rope on the high pulley, kneel facing the machine and hold the rope beside your head. Curl your spine down, bringing your elbows toward your knees."
+              },
+              "coach": {
+                "ar": [
+                  "الحركة من البطن – لفّ العمود الفقري، مو انحناء من الورك.",
+                  "اعصر تحت ثانية وارجع ببطء.",
+                  "زيد الوزن مع الوقت متل أي عضلة تانية."
+                ],
+                "en": [
+                  "Move from the abs – round your spine, don't hinge at the hips.",
+                  "Squeeze for a second at the bottom, return slowly.",
+                  "Add weight over time like any other muscle."
+                ]
+              },
+              "avoid": {
+                "ar": ["تشد بإيديك", "تقعد عكعابك وتنزل بالورك"],
+                "en": ["Pulling with your arms", "Sitting back and hinging at the hips"]
+              },
+              "videoQuery": "cable crunch how to",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "كرنش عالأرض", "en": "Floor crunch" },
+                "de": "Crunch am Boden",
+                "machine": null,
+                "equipment": { "ar": "فرشة", "en": "Mat", "de": "Matte" },
+                "setup": {
+                  "ar": "تمدّد على ضهرك والركب مثنية، وارفع كتافك عن الأرض بعصرة البطن.",
+                  "en": "Lie on your back, knees bent, and lift your shoulders off the floor by squeezing your abs."
+                },
+                "why": { "ar": "إذا الكيبل مشغول.", "en": "When the cable is busy." },
+                "videoQuery": "crunch proper form",
                 "videoId": ""
               }
             }
           ]
         }
-      ],
-      "maiExtras": [
-        {
-          "id": "mai-d1-plank",
-          "name": { "ar": "بلانك", "en": "Plank" },
-          "de": "Unterarmstütz (Plank)",
-          "sets": 3,
-          "reps": { "ar": "٣٠–٤٥ ث", "en": "30–45 s" },
-          "note": { "ar": "البطن مشدود والحوض ما ينزل.", "en": "Abs tight, don't let the hips sag." },
-          "machine": null,
-          "equipment": { "ar": "فرشة أرضية", "en": "Floor mat", "de": "Matte" },
-          "setup": {
-            "ar": "عالفرشة: الكوعين تحت الكتفين، والجسم خط مستقيم من الراس للكعب.",
-            "en": "On a mat: elbows under shoulders, body in a straight line from head to heels."
-          },
-          "coach": {
-            "ar": ["اعصري الأرداف وشدّي البطن كأنك عم تستعدي لضربة.", "تنفسي طبيعي – لا تحبسي نفسك.", "الجودة أهم من الوقت: وقفي لما يبدأ الحوض ينزل."],
-            "en": ["Squeeze the glutes and brace like you're about to take a punch.", "Breathe normally – don't hold your breath.", "Quality over time: stop when the hips start to sag."]
-          },
-          "avoid": { "ar": ["الحوض نازل أو عالي كتير", "الراس متدلي"], "en": ["Hips sagging or piked up", "Head hanging"] },
-          "videoQuery": "plank proper form",
-          "videoId": "6LqqeBtFn9M",
-          "alt": {
-            "name": { "ar": "بلانك عالركب", "en": "Knee plank" },
-            "de": "Unterarmstütz auf den Knien",
-            "machine": null,
-            "equipment": { "ar": "فرشة أرضية", "en": "Floor mat", "de": "Matte" },
-            "setup": {
-              "ar": "نفس البلانك بس الركب عالأرض. خط مستقيم من الراس للركب.",
-              "en": "Same plank with knees down. Straight line from head to knees."
-            },
-            "why": { "ar": "إذا البلانك الكامل صعب لسا – ابدئي هون وتقدّمي.", "en": "If the full plank is still too hard – start here and progress." },
-            "videoQuery": "knee plank beginner how to",
-            "videoId": "Of0YDiN9p00"
-          }
-        },
-        {
-          "id": "mai-d1-dead-bug",
-          "name": { "ar": "ديد بغ", "en": "Dead bug" },
-          "de": "Dead Bug",
-          "sets": 3,
-          "reps": { "ar": "١٠ لكل جهة", "en": "10 per side" },
-          "note": { "ar": "ضهرك لازق بالأرض طول الوقت.", "en": "Keep your lower back glued to the floor the whole time." },
-          "machine": null,
-          "equipment": { "ar": "فرشة أرضية", "en": "Floor mat", "de": "Matte" },
-          "setup": {
-            "ar": "استلقي عالضهر، الإيدين لفوق والركب ٩٠°. مدّي إيد ورجل عكس بعض ببطء ورجعي.",
-            "en": "Lie on your back, arms up and knees at 90°. Slowly extend the opposite arm and leg, then return."
-          },
-          "coach": {
-            "ar": ["زفير كامل وإنتي عم تمدّي – بيشدّ البطن العميق.", "كل ما كانت الحركة أبطأ كل ما كانت أصعب وأفيد."],
-            "en": ["Exhale fully as you extend – it switches on the deep core.", "The slower you go, the harder and better it is."]
-          },
-          "avoid": { "ar": ["الضهر بيتقوّس عن الأرض", "سرعة بالحركة"], "en": ["Lower back arching off the floor", "Rushing the reps"] },
-          "videoQuery": "dead bug exercise how to",
-          "videoId": "GbSC02oU3To",
-          "alt": {
-            "name": { "ar": "بيرد دوغ", "en": "Bird dog" },
-            "de": "Vierfüßlerstand diagonal",
-            "machine": null,
-            "equipment": { "ar": "فرشة أرضية", "en": "Floor mat", "de": "Matte" },
-            "setup": {
-              "ar": "عالإيدين والركب: مدّي إيد ورجل عكس بعض لحد ما يصيروا خط مستقيم، وقفي ثانيتين ورجعي.",
-              "en": "On hands and knees: extend the opposite arm and leg into a straight line, hold 2 seconds, return."
-            },
-            "why": { "ar": "نفس تثبيت البطن والضهر، إذا الاستلقاء مزعج.", "en": "Same core and back stability if lying on your back is uncomfortable." },
-            "videoQuery": "bird dog exercise how to",
-            "videoId": "xEDnlOxeJH4"
-          }
-        },
-        {
-          "id": "mai-d1-treadmill",
-          "name": { "ar": "مشي على مشاية مائلة", "en": "Incline treadmill walk" },
-          "de": "Laufband mit Steigung",
-          "sets": 1,
-          "reps": { "ar": "١٥–٢٠ دقيقة", "en": "15–20 min" },
-          "note": { "ar": "بآخر التمرين – بيساعد بالتنشيف.", "en": "At the end of the workout – helps with fat loss." },
-          "machine": null,
-          "equipment": { "ar": "مشاية (Precor / Matrix)", "en": "Treadmill (Precor / Matrix)", "de": "Laufband" },
-          "setup": {
-            "ar": "ارفعي الميلان (Steigung) لـ ٨–١٢٪ وامشي ٤.٥–٥.٥ كم/س بدون ما تمسكي الدرابزين.",
-            "en": "Set the incline (Steigung) to 8–12% and walk 4.5–5.5 km/h without holding the rails."
-          },
-          "coach": {
-            "ar": ["لازم تقدري تحكي جمل قصيرة – هاد الجهد الصح لحرق الدهون.", "إذا مسكتي الدرابزين، خففي الميلان بدل ما تتعلقي."],
-            "en": ["You should be able to speak in short sentences – that's the right effort for fat burning.", "If you need the rails, lower the incline instead of hanging on."]
-          },
-          "avoid": { "ar": ["تتعلقي بالدرابزين", "سرعة عالية مع ميلان عالي من أول دقيقة"], "en": ["Hanging on the rails", "High speed and high incline from minute one"] },
-          "videoQuery": "incline treadmill walking",
-          "videoId": "MJ1Jdu1QTUk",
-          "alt": {
-            "name": { "ar": "جهاز الدرج (Stairmaster)", "en": "Stair climber" },
-            "de": "Stairmaster / Treppensteiger",
-            "machine": null,
-            "equipment": { "ar": "جهاز الدرج", "en": "Stair climber", "de": "Stairmaster" },
-            "setup": {
-              "ar": "ابدئي بسرعة بطيئة (مستوى ٤–٦)، اطلعي بكامل الرجل والجسم مستقيم.",
-              "en": "Start slow (level 4–6), step with your whole foot and stay upright."
-            },
-            "why": { "ar": "Gold's Krefeld فيه Stairmaster وClimb Mill – نفس الهدف وشغل أكتر للأرداف.", "en": "Gold's Krefeld has Stairmaster and Climb Mill – same goal, more glute work." },
-            "videoQuery": "stairmaster how to use proper form",
-            "videoId": "GMc8fUksKpY"
-          }
-        }
       ]
     },
     {
       "id": "d2",
-      "weekday": 3,
       "title": { "ar": "اليوم ٢ – ضهر + زند أمامي", "en": "Day 2 – Back + Biceps" },
       "short": { "ar": "ضهر + زند أمامي", "en": "Back + Biceps" },
       "de": "Rücken + Bizeps",
@@ -728,6 +678,7 @@
               "id": "d2-lat-wide",
               "name": { "ar": "سحب أمامي واسع", "en": "Wide-grip lat pulldown" },
               "de": "Latzug breit",
+              "reps": { "ar": "٦–١٠", "en": "6–10" },
               "machine": "3020",
               "setup": {
                 "ar": "عدّل المقعد لحتى تثبّت رجليك تحت المخدة (Stabilisationselement). مسكة أوسع من الكتف شوي.",
@@ -771,6 +722,7 @@
               "id": "d2-tbar-row",
               "name": { "ar": "سحب حرف T", "en": "T-bar row (chest-supported)" },
               "de": "T-Bar-Rudern mit Brustauflage",
+              "reps": { "ar": "٦–١٠", "en": "6–10" },
               "note": {
                 "ar": "إذا في آلة بتسند بطنك عليها، أحسن بمليون مرة من الحر – كرمال ضهرك ما يوجعك لما تزيد وزن.",
                 "en": "If there's a machine with a pad to lean on, it's a million times better than the free version – so your back doesn't hurt when you add weight."
@@ -781,11 +733,7 @@
                 "en": "This is the gym80 4018 – it has a chest pad and an angled foot platform. Chest on the pad, feet on the platform, choose the wide grip (upper back) or the narrow grip (lats)."
               },
               "coach": {
-                "ar": [
-                  "اسحب الكوعين لورا وضم لوحين الكتف بالآخر.",
-                  "الصدر ما بيترك السندة أبداً.",
-                  "نزّل لحد ما الكتف ينمطّ لقدام – بس بتحكّم."
-                ],
+                "ar": ["اسحب الكوعين لورا وضم لوحين الكتف بالآخر.", "الصدر ما بيترك السندة أبداً.", "نزّل لحد ما الكتف ينمطّ لقدام – بس بتحكّم."],
                 "en": [
                   "Drive the elbows back and squeeze the shoulder blades at the top.",
                   "Your chest never leaves the pad.",
@@ -891,8 +839,54 @@
                   "ar": "عدّل سندة الصدر والمقعد، المسكات بتدور مع إيدك. اسحب لجنب الصدر السفلي.",
                   "en": "Adjust chest pad and seat; the handles rotate freely. Row to the lower chest."
                 },
-                "why": { "ar": "مسنود من الصدر – أريح لأسفل الضهر بآخر التمرين.", "en": "Chest-supported – easier on the lower back at the end of the session." },
+                "why": {
+                  "ar": "مسنود من الصدر – أريح لأسفل الضهر بآخر التمرين.",
+                  "en": "Chest-supported – easier on the lower back at the end of the session."
+                },
                 "videoQuery": "seated row machine how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "d2-rdl",
+              "name": { "ar": "رفعة رومانية بالدنابل", "en": "Romanian deadlift (dumbbells)" },
+              "de": "Rumänisches Kreuzheben mit Kurzhanteln",
+              "sets": 3,
+              "reps": { "ar": "٨–١٠", "en": "8–10" },
+              "note": {
+                "ar": "بعد آخر تمرين ضهر. تمرين ورك للفخد الخلفي والأرداف – كان ناقص بالبرنامج.",
+                "en": "After the last back exercise. A hip hinge for hamstrings and glutes – it was missing from the programme."
+              },
+              "machine": null,
+              "equipment": { "ar": "دنابل", "en": "Dumbbells", "de": "Kurzhanteln" },
+              "setup": {
+                "ar": "اوقف والرجلين بعرض الحوض، الدنابل قدام فخادك. ادفش الورك لورا والركب مثنية شوي، نزّل الدنابل لنص الساق والضهر مستقيم، وارجع اطلع بعصرة الأرداف.",
+                "en": "Stand feet hip-width, dumbbells in front of your thighs. Push your hips back with soft knees, lower the dumbbells to mid-shin with a flat back, then stand up by squeezing your glutes."
+              },
+              "coach": {
+                "ar": ["الدنابل لازقة برجليك طول الحركة.", "انزل لحتى تحس مطّ قوي بالفخد الخلفي – مو لحد الأرض.", "انزل ب ٣ ثواني."],
+                "en": [
+                  "Keep the dumbbells close to your legs the whole time.",
+                  "Go down until you feel a strong hamstring stretch – not to the floor.",
+                  "Lower over 3 seconds."
+                ]
+              },
+              "avoid": {
+                "ar": ["تقوّس ضهرك لتنزل أكتر", "تثني الركب كتير فبتصير بطة"],
+                "en": ["Rounding your back to go lower", "Bending the knees so much it becomes a squat"]
+              },
+              "videoQuery": "dumbbell romanian deadlift form",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "سحب بين الرجلين بالكيبل", "en": "Cable pull-through" },
+                "de": "Pull-Through am Kabelzug",
+                "machine": "4004",
+                "setup": {
+                  "ar": "الحبل عالبكرة التحتانية، ضهرك للجهاز والحبل بين رجليك. ادفش الورك لورا وارجع اطلع بعصرة الأرداف.",
+                  "en": "Rope on the low pulley, back to the machine, rope between your legs. Push your hips back, then stand up squeezing your glutes."
+                },
+                "why": { "ar": "نفس حركة الورك بحمل أخف على الضهر.", "en": "Same hip hinge with less load on the lower back." },
+                "videoQuery": "cable pull through how to",
                 "videoId": ""
               }
             }
@@ -905,7 +899,10 @@
               "id": "d2-concentration-curl",
               "name": { "ar": "مركّز", "en": "Concentration curl" },
               "de": "Konzentrationscurls",
-              "note": { "ar": "على الماشين إذا موجودة، وإذا لا بالدنبل الحر.", "en": "On the machine if there is one, otherwise with a free dumbbell." },
+              "note": {
+                "ar": "على الماشين إذا موجودة، وإذا لا بالدنبل الحر.",
+                "en": "On the machine if there is one, otherwise with a free dumbbell."
+              },
               "machine": "3098",
               "setup": {
                 "ar": "عدّل المقعد لحتى يرتاح العضد كامل عالسندة والكوع عند محور الجهاز. عدّل عرض سندة العضد على قدّك.",
@@ -1005,7 +1002,10 @@
                 "ar": ["هاد بيشتغل عضلة الساعد والبراكيالس – بيعرّض الزند من الجنب.", "اطلع لحد الكتف تقريباً ونزّل ببطء."],
                 "en": ["This hits the brachialis and forearm – it widens the arm from the side.", "Curl to about shoulder height and lower slowly."]
               },
-              "avoid": { "ar": ["تلف الرسغ", "تهز جسمك"], "en": ["Twisting the wrist", "Swinging your body"] },
+              "avoid": {
+                "ar": ["تلف الرسغ", "تهز جسمك"],
+                "en": ["Twisting the wrist", "Swinging your body"]
+              },
               "videoQuery": "single arm cable hammer curl no handle",
               "videoId": "loA-V9N2qc0",
               "alt": {
@@ -1023,115 +1023,53 @@
               }
             }
           ]
-        }
-      ],
-      "maiExtras": [
-        {
-          "id": "mai-d2-back-extension",
-          "name": { "ar": "تمديد ضهر سفلي", "en": "Back extension" },
-          "de": "Rückenstrecker (Hyperextension)",
-          "sets": 3,
-          "reps": { "ar": "١٢–١٥", "en": "12–15" },
-          "note": {
-            "ar": "حركة بطيئة، لا تقوسي الضهر لورا زيادة. أهم تمرين للقوام.",
-            "en": "Slow movement, don't over-arch backwards. The most important exercise for posture."
-          },
-          "machine": null,
-          "equipment": { "ar": "مقعد تمديد الضهر ٤٥°", "en": "45° hyperextension bench", "de": "Hyperextension-Bank" },
-          "setup": {
-            "ar": "عدّلي السندة لتكون تحت عضمة الحوض مباشرة، وثبّتي الكعبين. انزلي وارجعي لحتى الجسم خط مستقيم.",
-            "en": "Set the pad just below your hip bones and lock your heels. Lower and come back up until your body is a straight line."
-          },
-          "coach": {
-            "ar": ["اطلعي بعصرة الأرداف، مو بتقويس الضهر.", "الإيدين عالصدر – لما يصير سهل، امسكي قرص صغير."],
-            "en": ["Come up by squeezing the glutes, not by arching the back.", "Arms across the chest – hold a small plate when it gets easy."]
-          },
-          "avoid": { "ar": ["تطلعي أعلى من خط الجسم", "سرعة ونطّ"], "en": ["Rising past a straight line", "Bouncing fast"] },
-          "videoQuery": "back extension hyperextension proper form",
-          "videoId": "H8Swl1N-uis",
-          "alt": {
-            "name": { "ar": "جهاز تمديد الضهر", "en": "Lower back machine" },
-            "de": "Rückenstrecker",
-            "machine": "3007",
-            "setup": {
-              "ar": "عدّلي سندة الضهر (٩ درجات) لتكون على نص الضهر، والرجلين عالدعسة. ادفشي لورا ببطء لحد ما يستقيم الجسم.",
-              "en": "Set the back pad (9 positions) to mid-back, feet on the footrest. Push back slowly until upright."
-            },
-            "why": { "ar": "أسهل وأأمن إذا المقعد مشغول أو صعب عليكي.", "en": "Easier and safer if the bench is busy or too hard." },
-            "videoQuery": "lower back extension machine how to",
-            "videoId": ""
-          }
         },
         {
-          "id": "mai-d2-face-pull",
-          "name": { "ar": "فيس بول", "en": "Face pull" },
-          "de": "Face Pull am Kabelzug",
-          "sets": 3,
-          "reps": { "ar": "١٥", "en": "15" },
-          "note": { "ar": "بيفتح الكتفين لورا ويصلح الانحناء لقدام.", "en": "Opens the shoulders back and fixes forward slouching." },
-          "machine": "4004",
-          "setup": {
-            "ar": "ركّبي الحبل والبكرة بمستوى الوجه. اسحبي الحبل لجهة الجبين والكوعين عاليين ومفتوحين.",
-            "en": "Attach the rope with the pulley at face height. Pull the rope toward your forehead with elbows high and wide."
-          },
-          "coach": {
-            "ar": ["بالآخر لفّي الإيدين لورا (متل وضعية العضلات) – هاد بيشتغل الكتف الخلفي والدوّارة.", "وزن خفيف – هاد تمرين قوام مو قوة."],
-            "en": ["At the end rotate your hands back (like a double-biceps pose) – this hits the rear delts and rotator cuff.", "Keep it light – this is a posture exercise, not a strength one."]
-          },
-          "avoid": { "ar": ["تسحبي لعند الرقبة", "تميلي لورا بجسمك"], "en": ["Pulling to the neck", "Leaning back with your body"] },
-          "videoQuery": "face pull cable how to",
-          "videoId": "3pToT5_DUiY",
-          "alt": {
-            "name": { "ar": "فراشة عكسي", "en": "Reverse fly machine" },
-            "de": "Butterfly Reverse",
-            "machine": "3025",
-            "setup": {
-              "ar": "اقعدي ووجهك للجهاز، المسكات بمستوى الكتف. افتحي لورا والكوع مثني شوي.",
-              "en": "Sit facing the machine, handles at shoulder height. Open backwards with slightly bent elbows."
-            },
-            "why": { "ar": "نفس العضلات الخلفية إذا الكيبل مشغول.", "en": "Same rear muscles if the cable is busy." },
-            "videoQuery": "reverse pec deck machine how to",
-            "videoId": "JL8nHvZcAK8"
-          }
-        },
-        {
-          "id": "mai-d2-treadmill",
-          "name": { "ar": "مشي على مشاية مائلة", "en": "Incline treadmill walk" },
-          "de": "Laufband mit Steigung",
-          "sets": 1,
-          "reps": { "ar": "١٥–٢٠ دقيقة", "en": "15–20 min" },
-          "machine": null,
-          "equipment": { "ar": "مشاية (Precor / Matrix)", "en": "Treadmill (Precor / Matrix)", "de": "Laufband" },
-          "setup": {
-            "ar": "ارفعي الميلان (Steigung) لـ ٨–١٢٪ وامشي ٤.٥–٥.٥ كم/س بدون ما تمسكي الدرابزين.",
-            "en": "Set the incline (Steigung) to 8–12% and walk 4.5–5.5 km/h without holding the rails."
-          },
-          "coach": {
-            "ar": ["لازم تقدري تحكي جمل قصيرة – هاد الجهد الصح.", "زيدي دقيقة كل أسبوع لحد ٢٠."],
-            "en": ["You should be able to speak in short sentences – that's the right effort.", "Add a minute each week up to 20."]
-          },
-          "avoid": { "ar": ["تتعلقي بالدرابزين"], "en": ["Hanging on the rails"] },
-          "videoQuery": "incline treadmill walking",
-          "videoId": "MJ1Jdu1QTUk",
-          "alt": {
-            "name": { "ar": "جهاز الدرج (Stairmaster)", "en": "Stair climber" },
-            "de": "Stairmaster / Treppensteiger",
-            "machine": null,
-            "equipment": { "ar": "جهاز الدرج", "en": "Stair climber", "de": "Stairmaster" },
-            "setup": {
-              "ar": "ابدئي بسرعة بطيئة (مستوى ٤–٦)، اطلعي بكامل الرجل والجسم مستقيم.",
-              "en": "Start slow (level 4–6), step with your whole foot and stay upright."
-            },
-            "why": { "ar": "نفس الهدف وشغل أكتر للأرداف.", "en": "Same goal, more glute work." },
-            "videoQuery": "stairmaster how to use proper form",
-            "videoId": "GMc8fUksKpY"
-          }
+          "name": { "ar": "الكتف الخلفي", "en": "Rear delts" },
+          "exercises": [
+            {
+              "id": "d3-reverse-butterfly",
+              "name": { "ar": "فراشة عكسي", "en": "Reverse butterfly" },
+              "de": "Reverse Butterfly",
+              "sets": 2,
+              "reps": { "ar": "١٥", "en": "15" },
+              "machine": "3025",
+              "setup": {
+                "ar": "اقعد ووجهك للجهاز وصدرك عالسندة. المسكات بمستوى الكتف. فيه خيارين مسكة – المحايدة (الكف لجوا) أريح.",
+                "en": "Sit facing the machine with your chest on the pad. Handles at shoulder height. Two grip options – neutral (palms in) is more comfortable."
+              },
+              "coach": {
+                "ar": ["افتح لورا بالكوع، ولا تضم لوحين الكتف كتير – خلي الشغل عالكتف الخلفي.", "وقفة ثانية بالفتحة."],
+                "en": [
+                  "Open back with the elbows and don't over-squeeze the shoulder blades – keep it on the rear delts.",
+                  "Pause for a second at the back."
+                ]
+              },
+              "avoid": {
+                "ar": ["وزن تقيل وحركة قصيرة", "تشيل صدرك عن السندة"],
+                "en": ["Heavy weight with short reps", "Lifting your chest off the pad"]
+              },
+              "videoQuery": "reverse pec deck machine how to",
+              "videoId": "JL8nHvZcAK8",
+              "alt": {
+                "name": { "ar": "فتح عكسي بالكيبل", "en": "Cable reverse fly" },
+                "de": "Reverse Fly am Kabelzug",
+                "machine": "4004",
+                "setup": {
+                  "ar": "البكرتين بمستوى الكتف بدون مسكات (امسك الكيبل). كل إيد بتمسك الكيبل العكسي، وافتح لبرا.",
+                  "en": "Both pulleys at shoulder height, no handles (hold the cable). Cross your arms to grab the opposite cables and open out."
+                },
+                "why": { "ar": "نفس العضلة إذا الجهاز مشغول.", "en": "Same muscle when the machine is busy." },
+                "videoQuery": "cable reverse fly rear delt how to",
+                "videoId": "IloCYmYWayM"
+              }
+            }
+          ]
         }
       ]
     },
     {
       "id": "d3",
-      "weekday": 5,
       "title": { "ar": "اليوم ٣ – أجرين + كتف", "en": "Day 3 – Legs + Shoulders" },
       "short": { "ar": "أجرين + كتف", "en": "Legs + Shoulders" },
       "de": "Beine + Schultern",
@@ -1140,42 +1078,48 @@
           "name": { "ar": "الأجرين", "en": "Legs" },
           "exercises": [
             {
-              "id": "d3-leg-extension",
-              "name": { "ar": "رد أمامي", "en": "Leg extension" },
-              "de": "Beinstrecker",
-              "machine": "3001",
+              "id": "d3-squat",
+              "name": { "ar": "بطة", "en": "Squat" },
+              "de": "Kniebeuge",
+              "reps": { "ar": "٦–١٠", "en": "6–10" },
+              "note": { "ar": "حر أو على جهاز السميث (Multipresse).", "en": "Free or on the Smith machine (Multipresse)." },
+              "machine": null,
+              "equipment": { "ar": "بار حر أو جهاز سميث", "en": "Barbell rack or Smith machine", "de": "Power Rack / Multipresse" },
               "setup": {
-                "ar": "عدّل المسند (٧ درجات) لحتى تكون الركبة عند محور الجهاز (النقطة الحمرا/المحور). مخدة الرجل (٩ درجات) فوق الكاحل مباشرة. امسك المسكات الجانبية.",
-                "en": "Set the backrest (7 positions) so your knee lines up with the pivot. Foot pad (9 positions) just above the ankle. Hold the side handles."
+                "ar": "البار عأعلى الضهر (مو عالرقبة)، الرجلين بعرض الكتف. انزل كأنك عم تقعد والركب باتجاه أصابع الرجل. بالسميث: الرجلين لقدام شوي.",
+                "en": "Bar on the upper back (not the neck), feet shoulder-width. Sit down and back, knees over the toes. On the Smith: feet slightly forward."
               },
               "coach": {
                 "ar": [
-                  "هاد أول تمرين – عملو جولة إحماء خفيفة (١٥ عدة) قبل الجولات الحقيقية.",
-                  "وقفة ثانية فوق واعصر الفخد، ونزّل لآخر المدى ببطء – الجزء المثني هو الأهم للنمو.",
-                  "اسند ضهرك ميلة لورا شوي – بتشتغل عضلة الفخد المستقيمة أكتر."
+                  "خد نفس عميق وشد البطن قبل كل نزلة.",
+                  "انزل لحد ما الفخد يوازي الأرض أو أعمق إذا الضهر بيضل مستقيم.",
+                  "إذا جديد عالبطة: ابدأ بالسميث أو الخيار B لحتى تتعلم الحركة."
                 ],
                 "en": [
-                  "First exercise – do one light warm-up set (15 reps) before the working sets.",
-                  "Pause and squeeze at the top, lower slowly to full bend – the bent-knee part matters most for growth.",
-                  "Recline the back pad slightly – it works the rectus femoris more."
+                  "Big breath and brace before every descent.",
+                  "Go to thighs parallel or deeper if your back stays neutral.",
+                  "New to squats? Start on the Smith or option B to learn the pattern."
                 ]
               },
               "avoid": {
-                "ar": ["ترفع حوضك عن المقعد", "ترمي الوزن لفوق بسرعة"],
-                "en": ["Lifting your hips off the seat", "Kicking the weight up fast"]
+                "ar": ["الركب بتفوت لجوا", "الكعب بيرتفع عن الأرض"],
+                "en": ["Knees caving in", "Heels lifting off the floor"]
               },
-              "videoQuery": "leg extension machine how to",
-              "videoId": "swZQC689o9U",
+              "videoQuery": "barbell squat proper form",
+              "videoId": "rrJIyZGlK8c",
               "alt": {
-                "name": { "ar": "رد أمامي بالأقراص (Pure Kraft)", "en": "Plate-loaded leg extension" },
-                "de": "Pure Kraft Beinstrecker",
-                "machine": "4336N",
+                "name": { "ar": "بطة بندولية (Pendulum)", "en": "Pendulum squat" },
+                "de": "Pure Kraft Pendulum Squat",
+                "machine": "4353N",
                 "setup": {
-                  "ar": "نفس الضبط: الركبة عند المحور والمخدة فوق الكاحل. الجهاز فيه آلية بتلحق قوة الفخد.",
-                  "en": "Same setup: knee at the pivot, pad above the ankle. Its linkage follows your strength curve."
+                  "ar": "الكتف تحت المخدات، الرجلين بنص الدعسة. انزل لعمق كامل – الجهاز بيحمي ضهرك.",
+                  "en": "Shoulders under the pads, feet mid-plate. Go to full depth – the machine protects your back."
                 },
-                "why": { "ar": "نفس التمرين إذا الأول مشغول.", "en": "Same exercise if the first one is taken." },
-                "videoQuery": "plate loaded leg extension how to",
+                "why": {
+                  "ar": "عمق كامل وأمان أكتر من البار الحر – مثالي إذا البطة الحرة صعبة.",
+                  "en": "Full depth and more safety than a free barbell – ideal if free squats feel hard."
+                },
+                "videoQuery": "pendulum squat how to",
                 "videoId": ""
               }
             },
@@ -1183,6 +1127,7 @@
               "id": "d3-leg-press",
               "name": { "ar": "دفّاش", "en": "Leg press" },
               "de": "Beinpresse",
+              "reps": { "ar": "٦–١٠", "en": "6–10" },
               "machine": "3031",
               "setup": {
                 "ar": "عدّل وضعية المقعد لحتى تكون الركبة ٩٠° أو أكتر بالبداية. الرجلين بعرض الكتف بنص الدعسة. فك قفل الأمان (Ablageposition) قبل أول عدة.",
@@ -1214,7 +1159,10 @@
                   "ar": "عدّل المقعد وزاوية المسند. نفس القواعد: عمق مع ضهر لازق، وبدون قفل الركبة.",
                   "en": "Adjust seat and back angle. Same rules: depth with your back flat, no knee lockout."
                 },
-                "why": { "ar": "نفس الحركة على جهاز تاني إذا الأول مشغول.", "en": "Same movement on another machine when the first is busy." },
+                "why": {
+                  "ar": "نفس الحركة على جهاز تاني إذا الأول مشغول.",
+                  "en": "Same movement on another machine when the first is busy."
+                },
                 "videoQuery": "seated leg press machine how to",
                 "videoId": ""
               }
@@ -1260,44 +1208,113 @@
               }
             },
             {
-              "id": "d3-squat",
-              "name": { "ar": "بطة", "en": "Squat" },
-              "de": "Kniebeuge",
-              "note": { "ar": "حر أو على جهاز السميث (Multipresse).", "en": "Free or on the Smith machine (Multipresse)." },
-              "machine": null,
-              "equipment": { "ar": "بار حر أو جهاز سميث", "en": "Barbell rack or Smith machine", "de": "Power Rack / Multipresse" },
+              "id": "d3-lying-leg-curl",
+              "name": { "ar": "رد خلفي منبطح", "en": "Lying leg curl" },
+              "de": "Beinbeuger liegend",
+              "sets": 3,
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "machine": "3002",
               "setup": {
-                "ar": "البار عأعلى الضهر (مو عالرقبة)، الرجلين بعرض الكتف. انزل كأنك عم تقعد والركب باتجاه أصابع الرجل. بالسميث: الرجلين لقدام شوي.",
-                "en": "Bar on the upper back (not the neck), feet shoulder-width. Sit down and back, knees over the toes. On the Smith: feet slightly forward."
+                "ar": "انبطح والركبة تحت المحور مباشرة، المخدة فوق الكعب. الحوض لازق بالمقعد.",
+                "en": "Lie face down with the knee just below the pivot, pad above the heels. Keep your hips down."
+              },
+              "coach": {
+                "ar": ["اعصر فوق ثانية وارجع ببطء ٣ ثواني.", "خلّي الحوض لازق بالمقعد طول الوقت."],
+                "en": ["Squeeze for a second at the top, return slowly over 3 seconds.", "Keep your hips pressed into the pad the whole time."]
+              },
+              "avoid": {
+                "ar": ["ترفع الحوض لتساعد", "ترجّع الوزن بسرعة"],
+                "en": ["Lifting your hips to help", "Letting the weight snap back"]
+              },
+              "videoQuery": "lying leg curl machine how to",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "رد خلفي", "en": "Leg curl" },
+                "de": "Beinbeuger sitzend",
+                "machine": "3003",
+                "setup": {
+                  "ar": "عدّل المسند (٧ درجات) لحتى تكون الركبة عند المحور. مخدة الرجل (٩ درجات) فوق الكعب من ورا، ونزّل مخدة الفخد لتثبّتك منيح.",
+                  "en": "Set the backrest (7 positions) so your knee is at the pivot. Foot pad (9 positions) just above the heels, and lower the thigh pad to lock you in."
+                },
+                "why": { "ar": "إذا المنبطح مشغول.", "en": "When the lying one is busy." },
+                "videoQuery": "seated leg curl machine how to",
+                "videoId": "t9sTSr-JYSs"
+              }
+            },
+            {
+              "id": "d3-calf-raise",
+              "name": { "ar": "رفع سمانة على جهاز الدفّاش", "en": "Calf raise on the leg press" },
+              "de": "Wadenheben an der Beinpresse",
+              "sets": 4,
+              "reps": { "ar": "١٢–١٥", "en": "12–15" },
+              "machine": null,
+              "equipment": { "ar": "جهاز الدفّاش", "en": "Leg press", "de": "Beinpresse" },
+              "setup": {
+                "ar": "حط أطراف رجليك على طرف الدعسة التحتاني والكعب برا. الركب ممدودة بس مو مقفولة. ادفش بأصابع رجلك لآخر نقطة، وانزل ببطء لتحس مطّ.",
+                "en": "Balls of your feet on the bottom edge of the plate, heels off. Knees straight but not locked. Push up onto your toes as far as you can, then lower slowly into a stretch."
+              },
+              "coach": {
+                "ar": ["وقّف ثانيتين تحت بالمطّ – هون بيصير النمو.", "الحركة الكاملة أهم من الوزن."],
+                "en": ["Pause 2 seconds in the bottom stretch – that's where growth happens.", "Full range matters more than the weight."]
+              },
+              "avoid": {
+                "ar": ["تنطّ بحركات قصيرة", "تثني الركب"],
+                "en": ["Bouncing through short reps", "Bending the knees"]
+              },
+              "videoQuery": "leg press calf raise how to",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "رفع سمانة واقف على السميث", "en": "Standing calf raise (Smith)" },
+                "de": "Wadenheben stehend an der Multipresse",
+                "machine": null,
+                "equipment": { "ar": "سميث + ستيب", "en": "Smith machine + step", "de": "Multipresse + Stepper" },
+                "setup": {
+                  "ar": "البار على كتافك، وأطراف رجليك على ستيب. اطلع لفوق ببطء وانزل لآخر المطّ.",
+                  "en": "Bar on your shoulders, balls of your feet on a step. Rise slowly and lower into a full stretch."
+                },
+                "why": { "ar": "إذا جهاز الدفّاش مشغول.", "en": "When the leg press is busy." },
+                "videoQuery": "smith machine calf raise",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "d3-leg-extension",
+              "name": { "ar": "رد أمامي", "en": "Leg extension" },
+              "de": "Beinstrecker",
+              "optional": true,
+              "machine": "3001",
+              "setup": {
+                "ar": "عدّل المسند (٧ درجات) لحتى تكون الركبة عند محور الجهاز (النقطة الحمرا/المحور). مخدة الرجل (٩ درجات) فوق الكاحل مباشرة. امسك المسكات الجانبية.",
+                "en": "Set the backrest (7 positions) so your knee lines up with the pivot. Foot pad (9 positions) just above the ankle. Hold the side handles."
               },
               "coach": {
                 "ar": [
-                  "خد نفس عميق وشد البطن قبل كل نزلة.",
-                  "انزل لحد ما الفخد يوازي الأرض أو أعمق إذا الضهر بيضل مستقيم.",
-                  "إذا جديد عالبطة: ابدأ بالسميث أو الخيار B لحتى تتعلم الحركة."
+                  "هاد أول تمرين – عملو جولة إحماء خفيفة (١٥ عدة) قبل الجولات الحقيقية.",
+                  "وقفة ثانية فوق واعصر الفخد، ونزّل لآخر المدى ببطء – الجزء المثني هو الأهم للنمو.",
+                  "اسند ضهرك ميلة لورا شوي – بتشتغل عضلة الفخد المستقيمة أكتر."
                 ],
                 "en": [
-                  "Big breath and brace before every descent.",
-                  "Go to thighs parallel or deeper if your back stays neutral.",
-                  "New to squats? Start on the Smith or option B to learn the pattern."
+                  "First exercise – do one light warm-up set (15 reps) before the working sets.",
+                  "Pause and squeeze at the top, lower slowly to full bend – the bent-knee part matters most for growth.",
+                  "Recline the back pad slightly – it works the rectus femoris more."
                 ]
               },
               "avoid": {
-                "ar": ["الركب بتفوت لجوا", "الكعب بيرتفع عن الأرض"],
-                "en": ["Knees caving in", "Heels lifting off the floor"]
+                "ar": ["ترفع حوضك عن المقعد", "ترمي الوزن لفوق بسرعة"],
+                "en": ["Lifting your hips off the seat", "Kicking the weight up fast"]
               },
-              "videoQuery": "barbell squat proper form",
-              "videoId": "rrJIyZGlK8c",
+              "videoQuery": "leg extension machine how to",
+              "videoId": "swZQC689o9U",
               "alt": {
-                "name": { "ar": "بطة بندولية (Pendulum)", "en": "Pendulum squat" },
-                "de": "Pure Kraft Pendulum Squat",
-                "machine": "4353N",
+                "name": { "ar": "رد أمامي بالأقراص (Pure Kraft)", "en": "Plate-loaded leg extension" },
+                "de": "Pure Kraft Beinstrecker",
+                "machine": "4336N",
                 "setup": {
-                  "ar": "الكتف تحت المخدات، الرجلين بنص الدعسة. انزل لعمق كامل – الجهاز بيحمي ضهرك.",
-                  "en": "Shoulders under the pads, feet mid-plate. Go to full depth – the machine protects your back."
+                  "ar": "نفس الضبط: الركبة عند المحور والمخدة فوق الكاحل. الجهاز فيه آلية بتلحق قوة الفخد.",
+                  "en": "Same setup: knee at the pivot, pad above the ankle. Its linkage follows your strength curve."
                 },
-                "why": { "ar": "عمق كامل وأمان أكتر من البار الحر – مثالي إذا البطة الحرة صعبة.", "en": "Full depth and more safety than a free barbell – ideal if free squats feel hard." },
-                "videoQuery": "pendulum squat how to",
+                "why": { "ar": "نفس التمرين إذا الأول مشغول.", "en": "Same exercise if the first one is taken." },
+                "videoQuery": "plate loaded leg extension how to",
                 "videoId": ""
               }
             }
@@ -1310,6 +1327,7 @@
               "id": "d3-shoulder-press",
               "name": { "ar": "همر كتف أمامي", "en": "Shoulder press (machine)" },
               "de": "Schulterdrücken (Maschine)",
+              "reps": { "ar": "٦–١٠", "en": "6–10" },
               "machine": "3032",
               "setup": {
                 "ar": "عدّل المقعد (٧ درجات) لحتى تكون المسكات بمستوى الكتف أو فوق بشوي. استعمل دعسة البداية، والضهر لازق.",
@@ -1350,7 +1368,10 @@
               "id": "d3-lateral-raise",
               "name": { "ar": "دنبل جانبي", "en": "Lateral raise" },
               "de": "Seitheben",
-              "note": { "ar": "إذا في ماشين إلها أحسن وأحسن، وإذا لا بالدنابل.", "en": "Even better on a machine if there is one, otherwise with dumbbells." },
+              "note": {
+                "ar": "إذا في ماشين إلها أحسن وأحسن، وإذا لا بالدنابل.",
+                "en": "Even better on a machine if there is one, otherwise with dumbbells."
+              },
               "machine": "3050",
               "setup": {
                 "ar": "عدّل المقعد لحتى يكون الكتف عند محور الجهاز. المسكات بتتحرك لتلحق طول إيدك.",
@@ -1382,39 +1403,12 @@
                   "ar": "البكرة لتحت، اوقف بجنب الجهاز وامسك الكيبل بالإيد البعيدة. ارفع لجنب لمستوى الكتف.",
                   "en": "Pulley low, stand side-on and hold the cable in the far hand. Raise out to shoulder height."
                 },
-                "why": { "ar": "الكيبل بيعطي شد من أول الحركة – أحسن من الدنابل.", "en": "Cables load the very start of the movement – better than dumbbells." },
+                "why": {
+                  "ar": "الكيبل بيعطي شد من أول الحركة – أحسن من الدنابل.",
+                  "en": "Cables load the very start of the movement – better than dumbbells."
+                },
                 "videoQuery": "single arm cable lateral raise how to",
                 "videoId": "J-6uEOkYAKM"
-              }
-            },
-            {
-              "id": "d3-front-raise-rope",
-              "name": { "ar": "حبل أمامي", "en": "Cable rope front raise" },
-              "de": "Frontheben am Kabelzug mit Seil",
-              "machine": "4004",
-              "setup": {
-                "ar": "البكرة لتحت وركّب الحبل. دير ضهرك للجهاز والكيبل بين رجليك، وارفع الإيدين لقدام لمستوى الكتف.",
-                "en": "Pulley at the bottom with the rope attached. Face away with the cable between your legs and raise your arms forward to shoulder height."
-              },
-              "coach": {
-                "ar": ["الكتف الأمامي بيشتغل كتير بتمارين الصدر – خلي هالتمرين خفيف ونظيف.", "الكوع مثني شوي، ونزّل ببطء."],
-                "en": ["The front delts already work hard on chest day – keep this light and clean.", "Slight bend in the elbows, slow lowering."]
-              },
-              "avoid": { "ar": ["تميل لورا لترفع", "ترفع أعلى من الراس"], "en": ["Leaning back to lift", "Raising above head height"] },
-              "videoQuery": "cable rope front raise how to",
-              "videoId": "PmXz2Ik-On4",
-              "alt": {
-                "name": { "ar": "رفع أمامي بالدنابل", "en": "Dumbbell front raise" },
-                "de": "Frontheben mit Kurzhanteln",
-                "machine": null,
-                "equipment": { "ar": "دنابل", "en": "Dumbbells", "de": "Kurzhanteln" },
-                "setup": {
-                  "ar": "دنبل بكل إيد قدام الفخد. ارفع لقدام لمستوى الكتف ونزّل ببطء.",
-                  "en": "A dumbbell in each hand in front of your thighs. Raise forward to shoulder height, lower slowly."
-                },
-                "why": { "ar": "إذا الكيبل مشغول.", "en": "When the cable is busy." },
-                "videoQuery": "dumbbell front raise how to",
-                "videoId": "-t7fuZ0KhDA"
               }
             },
             {
@@ -1428,9 +1422,15 @@
               },
               "coach": {
                 "ar": ["افتح لورا بالكوع، ولا تضم لوحين الكتف كتير – خلي الشغل عالكتف الخلفي.", "وقفة ثانية بالفتحة."],
-                "en": ["Open back with the elbows and don't over-squeeze the shoulder blades – keep it on the rear delts.", "Pause for a second at the back."]
+                "en": [
+                  "Open back with the elbows and don't over-squeeze the shoulder blades – keep it on the rear delts.",
+                  "Pause for a second at the back."
+                ]
               },
-              "avoid": { "ar": ["وزن تقيل وحركة قصيرة", "تشيل صدرك عن السندة"], "en": ["Heavy weight with short reps", "Lifting your chest off the pad"] },
+              "avoid": {
+                "ar": ["وزن تقيل وحركة قصيرة", "تشيل صدرك عن السندة"],
+                "en": ["Heavy weight with short reps", "Lifting your chest off the pad"]
+              },
               "videoQuery": "reverse pec deck machine how to",
               "videoId": "JL8nHvZcAK8",
               "alt": {
@@ -1461,7 +1461,10 @@
                 "ar": ["وقفة ثانيتين فوق – هون الفايدة.", "اسحب الكتف شوي لورا مع الطلعة."],
                 "en": ["Hold 2 seconds at the top – that's where the work is.", "Pull the shoulders slightly back as you rise."]
               },
-              "avoid": { "ar": ["تدوير الكتف", "تثني الكوع"], "en": ["Rolling the shoulders", "Bending the elbows"] },
+              "avoid": {
+                "ar": ["تدوير الكتف", "تثني الكوع"],
+                "en": ["Rolling the shoulders", "Bending the elbows"]
+              },
               "videoQuery": "dumbbell shrugs how to",
               "videoId": "cJRVVxmytaM",
               "alt": {
@@ -1480,117 +1483,1054 @@
             }
           ]
         }
-      ],
-      "maiSwap": {
-        "replace": "d3-shrugs",
-        "with": "mai-d2-face-pull",
-        "note": {
-          "ar": "مي: بدّلي <b>هز الرقبة</b> بـ «فيس بول» (من اليوم ٢) – الرقبة الضخمة مو هدفك.",
-          "en": "Mai: swap <b>shrugs</b> for face pulls (from Day 2) – big traps aren't your goal."
-        }
-      },
-      "maiExtras": [
-        {
-          "id": "mai-d3-glute",
-          "name": { "ar": "جهاز الأرداف", "en": "Glute machine" },
-          "de": "Gluteus-Maschine",
-          "sets": 3,
-          "reps": { "ar": "١٢–١٥", "en": "12–15" },
-          "machine": "3005",
-          "setup": {
-            "ar": "عدّلي ارتفاع سندة الصدر، اسندي صدرك وامسكي المسكات، وحطي رجل عالدعسة. ادفشي لورا/لفوق من الكعب وارجعي ببطء.",
-            "en": "Adjust the chest pad height, lean on it and hold the handles, one foot on the plate. Push back/up through the heel and return slowly."
-          },
-          "coach": {
-            "ar": ["ادفشي بالكعب مو بأصابع الرجل.", "اعصري الأرداف فوق ثانية، ولا تقوّسي ضهرك.", "ابدئي بالرجل الأضعف."],
-            "en": ["Push through the heel, not the toes.", "Squeeze the glute for a second at the top without arching your back.", "Start with the weaker leg."]
-          },
-          "avoid": { "ar": ["تقويس أسفل الضهر بآخر الحركة", "سرعة"], "en": ["Arching the lower back at the top", "Rushing"] },
-          "videoQuery": "glute kickback machine how to",
-          "videoId": "WhtxQnm4254",
-          "alt": {
-            "name": { "ar": "Hip Thrust على الجهاز", "en": "Hip thrust machine" },
-            "de": "Pure Kraft Booty Booster",
-            "machine": "4352",
-            "setup": {
-              "ar": "ضهرك عالسندة والحزام/الرول فوق الحوض. ادفشي بالكعب لفوق لحد ما يصير الجسم خط مستقيم، اعصري ونزلي.",
-              "en": "Back on the pad, roller over your hips. Drive through the heels until your body is straight, squeeze and lower."
-            },
-            "why": { "ar": "أقوى تمرين للأرداف – Gold's Krefeld فيه كمان Bootybuilder بالـ Functional.", "en": "The strongest glute builder – Gold's Krefeld also has a Bootybuilder in the functional area." },
-            "videoQuery": "hip thrust machine how to",
-            "videoId": ""
-          }
-        },
-        {
-          "id": "mai-d3-abduction",
-          "name": { "ar": "فتح أجرين", "en": "Hip abduction" },
-          "de": "Abduktoren-Maschine",
-          "sets": 3,
-          "reps": { "ar": "١٥", "en": "15" },
-          "machine": "3028",
-          "setup": {
-            "ar": "عدّلي منظم المدى (ROM) لحتى تبدئي بالرجلين قريبين. السندات عالركب من برا وضهرك عالمسند.",
-            "en": "Set the range-of-motion lever so you start with legs close together. Pads on the outside of your knees, back on the rest."
-          },
-          "coach": {
-            "ar": ["جرّبي تميلي لقدام شوي – بيشتغل الأرداف العلوية أكتر.", "وقفة ثانية بالفتحة، ورجعة بطيئة بدون ما يخبط الوزن."],
-            "en": ["Try leaning forward slightly – it hits the upper glutes more.", "Pause at the open position, return slowly without the stack touching."]
-          },
-          "avoid": { "ar": ["ترجعي بسرعة والوزن بيخبط"], "en": ["Snapping back and banging the stack"] },
-          "videoQuery": "hip abduction machine how to",
-          "videoId": "OjI5OpV6IWA",
-          "alt": {
-            "name": { "ar": "فتح أجرين بالمطاط", "en": "Banded seated abduction" },
-            "de": "Abduktion mit Miniband",
-            "machine": null,
-            "equipment": { "ar": "مطاطة صغيرة (Miniband)", "en": "Miniband", "de": "Miniband" },
-            "setup": {
-              "ar": "المطاطة فوق الركب، اقعدي عطرف المقعد وافتحي الركب لبرا ورجعي ببطء.",
-              "en": "Band above the knees, sit on the edge of a bench and push the knees out, return slowly."
-            },
-            "why": { "ar": "Minibands موجودين بالـ Functional – ما في انتظار.", "en": "Minibands are in the functional area – no waiting." },
-            "videoQuery": "seated banded hip abduction mini band",
-            "videoId": "evslMlzxhuU"
-          }
-        },
-        {
-          "id": "mai-d3-pallof",
-          "name": { "ar": "بالوف برس", "en": "Pallof press" },
-          "de": "Pallof Press am Kabelzug",
-          "sets": 3,
-          "reps": { "ar": "١٠ لكل جهة", "en": "10 per side" },
-          "note": { "ar": "للبطن والخصر بدون ما تكبّر الخصر.", "en": "For abs and waist without thickening the waist." },
-          "machine": "4004",
-          "setup": {
-            "ar": "البكرة بمستوى الصدر مع مسكة وحدة. وقفي جنب الجهاز، المسكة عند صدرك، ومدّي إيديكي لقدام بدون ما يلف جسمك.",
-            "en": "Pulley at chest height with a single handle. Stand side-on, handle at your chest, and press straight out without letting your torso rotate."
-          },
-          "coach": {
-            "ar": ["كل ما بعدتي عن الجهاز صار أصعب.", "وقفي ثانيتين والإيدين ممدودين – قاومي اللفّة."],
-            "en": ["The further from the machine, the harder it gets.", "Hold 2 seconds with arms extended – resist the twist."]
-          },
-          "avoid": { "ar": ["جسمك بيلف مع الكيبل", "الكتف بيطلع"], "en": ["Torso rotating with the cable", "Shrugging"] },
-          "videoQuery": "pallof press how to",
-          "videoId": "ma2OjgP5XDc",
-          "alt": {
-            "name": { "ar": "بالوف برس بالمطاط", "en": "Band Pallof press" },
-            "de": "Pallof Press mit Widerstandsband",
-            "machine": null,
-            "equipment": { "ar": "مطاطة طويلة", "en": "Long resistance band", "de": "Widerstandsband" },
-            "setup": {
-              "ar": "اربطي المطاطة بعمود بمستوى الصدر. نفس الحركة: مدّي لقدام وقاومي اللفّة.",
-              "en": "Anchor the band to a post at chest height. Same move: press out and resist the twist."
-            },
-            "why": { "ar": "إذا برج الكيبل مشغول.", "en": "When the cable tower is busy." },
-            "videoQuery": "resistance band pallof press",
-            "videoId": "y1fOBVtANdM"
-          }
-        }
       ]
     }
   ],
-  "maiExtrasNote": {
-    "ar": "هالتمارين اقتراح لهدف مي (بطن، قوام، أرداف) – مو من برنامج غيث.",
-    "en": "These are suggestions for Mai's goals (core, posture, glutes) – not part of Ghaith's programme."
-  }
+  "maiDays": [
+    {
+      "id": "d1",
+      "title": { "ar": "اليوم ١ – أرداف + ضهر", "en": "Day 1 – Glutes + Pull" },
+      "short": { "ar": "أرداف + ضهر", "en": "Glutes + Pull" },
+      "de": "Gesäß + Rücken",
+      "groups": [
+        {
+          "name": { "ar": "الأرداف", "en": "Glutes" },
+          "exercises": [
+            {
+              "id": "mai-hip-thrust",
+              "name": { "ar": "Hip Thrust على الجهاز", "en": "Hip thrust (machine)" },
+              "de": "Pure Kraft Booty Booster",
+              "sets": 3,
+              "reps": { "ar": "٨–١٢", "en": "8–12" },
+              "note": {
+                "ar": "أهم تمرين للأرداف – أول تمرين وإنتي بكامل طاقتك.",
+                "en": "The key glute exercise – it goes first while you're fresh."
+              },
+              "machine": "4352",
+              "setup": {
+                "ar": "ضهرك عالسندة والحزام/الرول فوق الحوض. ادفشي بالكعب لفوق لحد ما يصير الجسم خط مستقيم، اعصري ونزلي.",
+                "en": "Back on the pad, roller over your hips. Drive through the heels until your body is straight, squeeze and lower."
+              },
+              "coach": {
+                "ar": [
+                  "الدقن لتحت والضلوع نازلة – الحركة من الورك مو من الضهر.",
+                  "وقفي ثانية فوق وإنتي عاصرة الأرداف.",
+                  "حطي رجليكي بحيث تكون الساق عمودية فوق."
+                ],
+                "en": [
+                  "Chin tucked, ribs down – the movement comes from the hips, not the lower back.",
+                  "Hold one second at the top with the glutes squeezed.",
+                  "Place your feet so your shins are vertical at the top."
+                ]
+              },
+              "avoid": {
+                "ar": ["تقويس الضهر فوق", "تدفشي بأصابع الرجل"],
+                "en": ["Arching the back at the top", "Pushing through the toes"]
+              },
+              "videoQuery": "hip thrust machine how to",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "Hip Thrust على السميث", "en": "Smith machine hip thrust" },
+                "de": "Hip Thrust an der Multipresse",
+                "machine": null,
+                "equipment": { "ar": "سميث + بنش", "en": "Smith machine + bench", "de": "Multipresse + Bank" },
+                "setup": {
+                  "ar": "أعلى ضهرك على طرف البنش والبار فوق الحوض مع مخدة. ادفشي بالكعب لفوق لحد ما يصير الجسم مستقيم.",
+                  "en": "Upper back on the bench edge, bar over your hips with a pad. Drive through your heels until your body is straight."
+                },
+                "why": { "ar": "نفس التمرين إذا الجهاز مشغول.", "en": "Same exercise when the machine is busy." },
+                "videoQuery": "smith machine hip thrust",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "mai-rdl",
+              "name": { "ar": "رفعة رومانية بالدنابل", "en": "Romanian deadlift (dumbbells)" },
+              "de": "Rumänisches Kreuzheben mit Kurzhanteln",
+              "sets": 3,
+              "reps": { "ar": "١٠", "en": "10" },
+              "note": {
+                "ar": "التمرين الأساسي للفخد الخلفي والأرداف – بيشدّ ورا الرجل.",
+                "en": "The main hamstring and glute builder – firms up the back of the legs."
+              },
+              "machine": null,
+              "equipment": { "ar": "دنابل", "en": "Dumbbells", "de": "Kurzhanteln" },
+              "setup": {
+                "ar": "وقفي والرجلين بعرض الحوض، الدنابل قدام فخادك. ادفشي الورك لورا والركب مثنية شوي، نزّلي الدنابل لنص الساق والضهر مستقيم، وارجعي اطلعي بعصرة الأرداف.",
+                "en": "Stand feet hip-width, dumbbells in front of your thighs. Push your hips back with soft knees, lower the dumbbells to mid-shin with a flat back, then stand up by squeezing your glutes."
+              },
+              "coach": {
+                "ar": ["الدنابل لازقة برجليكي طول الحركة.", "انزلي لحتى تحسي مطّ قوي ورا الفخد – مو لحد الأرض.", "ابدئي بوزن خفيف لحتى تتقني الحركة."],
+                "en": [
+                  "Keep the dumbbells close to your legs the whole time.",
+                  "Go down until you feel a strong stretch behind the thigh – not to the floor.",
+                  "Start light until the movement feels natural."
+                ]
+              },
+              "avoid": {
+                "ar": ["تقويس الضهر لتنزلي أكتر", "تثني الركب كتير"],
+                "en": ["Rounding your back to go lower", "Bending the knees too much"]
+              },
+              "videoQuery": "dumbbell romanian deadlift form",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "سحب بين الرجلين بالكيبل", "en": "Cable pull-through" },
+                "de": "Pull-Through am Kabelzug",
+                "machine": "4004",
+                "setup": {
+                  "ar": "الحبل عالبكرة التحتانية، ضهرك للجهاز والحبل بين رجليكي. ادفشي الورك لورا وارجعي اطلعي بعصرة الأرداف.",
+                  "en": "Rope on the low pulley, back to the machine, rope between your legs. Push your hips back, then stand up squeezing your glutes."
+                },
+                "why": { "ar": "نفس حركة الورك بحمل أخف على الضهر.", "en": "Same hip hinge with less load on the lower back." },
+                "videoQuery": "cable pull through how to",
+                "videoId": ""
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "الضهر", "en": "Back" },
+          "exercises": [
+            {
+              "id": "d2-lat-wide",
+              "name": { "ar": "سحب أمامي واسع", "en": "Wide-grip lat pulldown" },
+              "de": "Latzug breit",
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "machine": "3020",
+              "setup": {
+                "ar": "عدّل المقعد لحتى تثبّت رجليك تحت المخدة (Stabilisationselement). مسكة أوسع من الكتف شوي.",
+                "en": "Set the seat so your thighs lock under the pad (Stabilisationselement). Grip slightly wider than your shoulders."
+              },
+              "coach": {
+                "ar": [
+                  "ابدأ الحركة بإنك تنزّل الكتف لتحت، بعدين اسحب الكوعين لجنب جسمك.",
+                  "اسحب لأعلى الصدر وارفع صدرك لعند الإيدين.",
+                  "فوق: خلي الضهر ينمطّ كامل قبل العدة الجاية."
+                ],
+                "en": [
+                  "Start each rep by pulling your shoulders down, then drive the elbows to your sides.",
+                  "Pull to the upper chest and lift your chest toward your hands.",
+                  "At the top, let the lats stretch fully before the next rep."
+                ]
+              },
+              "avoid": {
+                "ar": ["تميل لورا كتير وتتمرجح", "تسحب ورا الراس"],
+                "en": ["Leaning far back and swinging", "Pulling behind the neck"]
+              },
+              "videoQuery": "wide grip lat pulldown how to",
+              "videoId": "lueEJGjTuPQ",
+              "alt": {
+                "name": { "ar": "سحب أمامي بالأقراص (Pure Kraft)", "en": "Plate-loaded lat pulldown" },
+                "de": "Pure Kraft Rückenzugmaschine Dual",
+                "machine": "4311",
+                "setup": {
+                  "ar": "ثبّت الفخاد تحت المخدة. المسكات بتتحرك مع إيدك – اسحب الكوعين لتحت ولورا.",
+                  "en": "Lock your thighs under the pad. The handles move with you – drive the elbows down and back."
+                },
+                "why": {
+                  "ar": "نفس العضلة، وكل إيد لحالها – ممتاز إذا جهة أضعف.",
+                  "en": "Same muscle, each side independent – great if one side is weaker."
+                },
+                "videoQuery": "plate loaded lat pulldown how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "d2-tbar-row",
+              "name": { "ar": "سحب حرف T", "en": "T-bar row (chest-supported)" },
+              "de": "T-Bar-Rudern mit Brustauflage",
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "note": {
+                "ar": "إذا في آلة بتسند بطنك عليها، أحسن بمليون مرة من الحر – كرمال ضهرك ما يوجعك لما تزيد وزن.",
+                "en": "If there's a machine with a pad to lean on, it's a million times better than the free version – so your back doesn't hurt when you add weight."
+              },
+              "machine": "4018",
+              "setup": {
+                "ar": "هاد جهاز gym80 4018 – فيه سندة صدر ودعسة مايلة. اسند صدرك، رجليك عالدعسة، واختار مسكة واسعة (ضهر علوي) أو ضيقة (لاتس).",
+                "en": "This is the gym80 4018 – it has a chest pad and an angled foot platform. Chest on the pad, feet on the platform, choose the wide grip (upper back) or the narrow grip (lats)."
+              },
+              "coach": {
+                "ar": ["اسحب الكوعين لورا وضم لوحين الكتف بالآخر.", "الصدر ما بيترك السندة أبداً.", "نزّل لحد ما الكتف ينمطّ لقدام – بس بتحكّم."],
+                "en": [
+                  "Drive the elbows back and squeeze the shoulder blades at the top.",
+                  "Your chest never leaves the pad.",
+                  "Lower until the shoulders reach forward – under control."
+                ]
+              },
+              "avoid": {
+                "ar": ["ترفع صدرك عن السندة لترفع وزن أكبر", "تهز رقبتك لفوق"],
+                "en": ["Lifting your chest off the pad to move more weight", "Jerking your neck up"]
+              },
+              "videoQuery": "chest supported t bar row machine how to",
+              "videoId": "TyLoy3n_a10",
+              "alt": {
+                "name": { "ar": "تجديف بسندة صدر (Power Row)", "en": "Chest-supported power row" },
+                "de": "Pure Kraft Power Row Dual",
+                "machine": "4327",
+                "setup": {
+                  "ar": "عدّل سندة الصدر لحتى توصل للمسكات وإيدك ممدودة. اسحب لجنب البطن.",
+                  "en": "Set the chest pad so you reach the handles with straight arms. Row toward your lower ribs."
+                },
+                "why": {
+                  "ar": "نفس الفكرة: صدر مسنود وضهر مرتاح، وكل إيد لحالها.",
+                  "en": "Same idea: chest supported, lower back spared, each arm independent."
+                },
+                "videoQuery": "chest supported row machine how to",
+                "videoId": ""
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "الصدر", "en": "Chest" },
+          "exercises": [
+            {
+              "id": "d1-incline-press",
+              "name": { "ar": "همر صدر مائل", "en": "Incline chest press (machine)" },
+              "de": "Schrägbankdrücken (Maschine)",
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "note": {
+                "ar": "مي: الخيار B (جهاز الأوزان) أسهل لتزيدي الوزن شوي شوي.",
+                "en": "Mai: option B (weight stack) lets you add weight in small steps."
+              },
+              "machine": "4329N",
+              "setup": {
+                "ar": "عدّل المقعد (٧ درجات) لحتى تكون المسكات بمستوى أعلى الصدر، تحت الترقوة بشوي. دوس عالدعسة (Einstiegshilfe) لتجيب المسكات لقدام، امسكها، وبعدين شيل رجلك. ضهرك وراسك لازقين بالمسند.",
+                "en": "Set the seat (7 positions) so the handles sit at upper-chest level, just below the collarbone. Press the foot lever (Einstiegshilfe) to bring the handles forward, grab them, then release. Back and head stay on the pad."
+              },
+              "coach": {
+                "ar": [
+                  "قبل أول عدة: لوحين الكتف لورا ولتحت، والصدر لفوق – وخليهم هيك لآخر جولة.",
+                  "نزّل بـ ٢–٣ ثواني لحد ما تحس بمطّ بالصدر – هالجزء الممطوط هو أهم جزء للنمو.",
+                  "الذراعين مستقلين: إذا إيد أضعف، هي اللي بتحدد عدد العدات."
+                ],
+                "en": [
+                  "Before rep one: shoulder blades back and down, chest up – keep it that way for the whole set.",
+                  "Lower for 2–3 seconds into a chest stretch – the stretched position matters most for growth.",
+                  "The arms are independent: if one side is weaker, it decides the rep count."
+                ]
+              },
+              "avoid": {
+                "ar": ["الكتفين بيطلعوا لقدام بآخر الدفشة", "المقعد عالي كتير فبيصير تمرين كتف"],
+                "en": ["Shoulders rolling forward at lockout", "Seat too high, turning it into a shoulder press"]
+              },
+              "videoQuery": "incline chest press machine how to",
+              "videoId": "ig0NyNlSce4",
+              "alt": {
+                "name": { "ar": "صدر مائل على جهاز الأوزان", "en": "Incline press (weight stack)" },
+                "de": "Schrägbank Dual",
+                "machine": "3042",
+                "setup": {
+                  "ar": "نفس الضبط: المسكات بمستوى أعلى الصدر، ودعسة البداية قبل ما تمسك. الوزن بالمسمار بدل الأقراص.",
+                  "en": "Same setup: handles at upper-chest level, use the start lever before gripping. Pin-loaded instead of plates."
+                },
+                "why": {
+                  "ar": "إذا جهاز الأقراص مشغول أو ما بدك تحمّل أقراص: نفس الحركة، وتبديل الوزن أسرع.",
+                  "en": "If the plate-loaded one is busy or you don't want to load plates: same movement, faster weight changes."
+                },
+                "videoQuery": "incline chest press machine how to",
+                "videoId": ""
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "القوام والبطن", "en": "Posture + core" },
+          "exercises": [
+            {
+              "id": "mai-d2-face-pull",
+              "name": { "ar": "فيس بول", "en": "Face pull" },
+              "de": "Face Pull am Kabelzug",
+              "sets": 3,
+              "reps": { "ar": "١٥", "en": "15" },
+              "note": { "ar": "بيفتح الكتفين لورا ويصلح الانحناء لقدام.", "en": "Opens the shoulders back and fixes forward slouching." },
+              "machine": "4004",
+              "setup": {
+                "ar": "ركّبي الحبل والبكرة بمستوى الوجه. اسحبي الحبل لجهة الجبين والكوعين عاليين ومفتوحين.",
+                "en": "Attach the rope with the pulley at face height. Pull the rope toward your forehead with elbows high and wide."
+              },
+              "coach": {
+                "ar": ["بالآخر لفّي الإيدين لورا (متل وضعية العضلات) – هاد بيشتغل الكتف الخلفي والدوّارة.", "وزن خفيف – هاد تمرين قوام مو قوة."],
+                "en": [
+                  "At the end rotate your hands back (like a double-biceps pose) – this hits the rear delts and rotator cuff.",
+                  "Keep it light – this is a posture exercise, not a strength one."
+                ]
+              },
+              "avoid": {
+                "ar": ["تسحبي لعند الرقبة", "تميلي لورا بجسمك"],
+                "en": ["Pulling to the neck", "Leaning back with your body"]
+              },
+              "videoQuery": "face pull cable how to",
+              "videoId": "3pToT5_DUiY",
+              "alt": {
+                "name": { "ar": "فراشة عكسي", "en": "Reverse fly machine" },
+                "de": "Butterfly Reverse",
+                "machine": "3025",
+                "setup": {
+                  "ar": "اقعدي ووجهك للجهاز، المسكات بمستوى الكتف. افتحي لورا والكوع مثني شوي.",
+                  "en": "Sit facing the machine, handles at shoulder height. Open backwards with slightly bent elbows."
+                },
+                "why": { "ar": "نفس العضلات الخلفية إذا الكيبل مشغول.", "en": "Same rear muscles if the cable is busy." },
+                "videoQuery": "reverse pec deck machine how to",
+                "videoId": "JL8nHvZcAK8"
+              }
+            },
+            {
+              "id": "mai-d1-dead-bug",
+              "name": { "ar": "ديد بغ", "en": "Dead bug" },
+              "de": "Dead Bug",
+              "sets": 3,
+              "reps": { "ar": "١٠ لكل جهة", "en": "10 per side" },
+              "note": { "ar": "ضهرك لازق بالأرض طول الوقت.", "en": "Keep your lower back glued to the floor the whole time." },
+              "machine": null,
+              "equipment": { "ar": "فرشة أرضية", "en": "Floor mat", "de": "Matte" },
+              "setup": {
+                "ar": "استلقي عالضهر، الإيدين لفوق والركب ٩٠°. مدّي إيد ورجل عكس بعض ببطء ورجعي.",
+                "en": "Lie on your back, arms up and knees at 90°. Slowly extend the opposite arm and leg, then return."
+              },
+              "coach": {
+                "ar": ["زفير كامل وإنتي عم تمدّي – بيشدّ البطن العميق.", "كل ما كانت الحركة أبطأ كل ما كانت أصعب وأفيد."],
+                "en": ["Exhale fully as you extend – it switches on the deep core.", "The slower you go, the harder and better it is."]
+              },
+              "avoid": {
+                "ar": ["الضهر بيتقوّس عن الأرض", "سرعة بالحركة"],
+                "en": ["Lower back arching off the floor", "Rushing the reps"]
+              },
+              "videoQuery": "dead bug exercise how to",
+              "videoId": "GbSC02oU3To",
+              "alt": {
+                "name": { "ar": "بيرد دوغ", "en": "Bird dog" },
+                "de": "Vierfüßlerstand diagonal",
+                "machine": null,
+                "equipment": { "ar": "فرشة أرضية", "en": "Floor mat", "de": "Matte" },
+                "setup": {
+                  "ar": "عالإيدين والركب: مدّي إيد ورجل عكس بعض لحد ما يصيروا خط مستقيم، وقفي ثانيتين ورجعي.",
+                  "en": "On hands and knees: extend the opposite arm and leg into a straight line, hold 2 seconds, return."
+                },
+                "why": {
+                  "ar": "نفس تثبيت البطن والضهر، إذا الاستلقاء مزعج.",
+                  "en": "Same core and back stability if lying on your back is uncomfortable."
+                },
+                "videoQuery": "bird dog exercise how to",
+                "videoId": "xEDnlOxeJH4"
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "كارديو", "en": "Cardio" },
+          "exercises": [
+            {
+              "id": "mai-d1-treadmill",
+              "name": { "ar": "مشي على مشاية مائلة", "en": "Incline treadmill walk" },
+              "de": "Laufband mit Steigung",
+              "sets": 1,
+              "reps": { "ar": "١٥–٢٠ دقيقة", "en": "15–20 min" },
+              "note": { "ar": "بآخر التمرين – بيساعد بالتنشيف.", "en": "At the end of the workout – helps with fat loss." },
+              "machine": null,
+              "equipment": { "ar": "مشاية (Precor / Matrix)", "en": "Treadmill (Precor / Matrix)", "de": "Laufband" },
+              "setup": {
+                "ar": "ارفعي الميلان (Steigung) لـ ٨–١٢٪ وامشي ٤.٥–٥.٥ كم/س بدون ما تمسكي الدرابزين.",
+                "en": "Set the incline (Steigung) to 8–12% and walk 4.5–5.5 km/h without holding the rails."
+              },
+              "coach": {
+                "ar": ["لازم تقدري تحكي جمل قصيرة – هاد الجهد الصح لحرق الدهون.", "إذا مسكتي الدرابزين، خففي الميلان بدل ما تتعلقي."],
+                "en": [
+                  "You should be able to speak in short sentences – that's the right effort for fat burning.",
+                  "If you need the rails, lower the incline instead of hanging on."
+                ]
+              },
+              "avoid": {
+                "ar": ["تتعلقي بالدرابزين", "سرعة عالية مع ميلان عالي من أول دقيقة"],
+                "en": ["Hanging on the rails", "High speed and high incline from minute one"]
+              },
+              "videoQuery": "incline treadmill walking",
+              "videoId": "MJ1Jdu1QTUk",
+              "alt": {
+                "name": { "ar": "جهاز الدرج (Stairmaster)", "en": "Stair climber" },
+                "de": "Stairmaster / Treppensteiger",
+                "machine": null,
+                "equipment": { "ar": "جهاز الدرج", "en": "Stair climber", "de": "Stairmaster" },
+                "setup": {
+                  "ar": "ابدئي بسرعة بطيئة (مستوى ٤–٦)، اطلعي بكامل الرجل والجسم مستقيم.",
+                  "en": "Start slow (level 4–6), step with your whole foot and stay upright."
+                },
+                "why": {
+                  "ar": "Gold's Krefeld فيه Stairmaster وClimb Mill – نفس الهدف وشغل أكتر للأرداف.",
+                  "en": "Gold's Krefeld has Stairmaster and Climb Mill – same goal, more glute work."
+                },
+                "videoQuery": "stairmaster how to use proper form",
+                "videoId": "GMc8fUksKpY"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": { "ar": "اليوم ٢ – أجرين + قوام", "en": "Day 2 – Legs + Posture" },
+      "short": { "ar": "أجرين + قوام", "en": "Legs + Posture" },
+      "de": "Beine + Haltung",
+      "groups": [
+        {
+          "name": { "ar": "الأجرين والأرداف", "en": "Legs + glutes" },
+          "exercises": [
+            {
+              "id": "d3-leg-press",
+              "name": { "ar": "دفّاش", "en": "Leg press" },
+              "de": "Beinpresse",
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "note": {
+                "ar": "مي: حطي رجليكي بأعلى الدعسة وأعرض شوي – بيشتغل الأرداف والفخد الخلفي أكتر.",
+                "en": "Mai: feet high and a bit wide on the plate – shifts the work to glutes and hamstrings."
+              },
+              "machine": "3031",
+              "setup": {
+                "ar": "عدّل وضعية المقعد لحتى تكون الركبة ٩٠° أو أكتر بالبداية. الرجلين بعرض الكتف بنص الدعسة. فك قفل الأمان (Ablageposition) قبل أول عدة.",
+                "en": "Adjust the seat so your knees start at 90° or deeper. Feet shoulder-width in the middle of the plate. Release the safety/start position before the first rep."
+              },
+              "coach": {
+                "ar": [
+                  "انزل لأعمق نقطة بتقدر فيها تخلي أسفل ضهرك لازق بالمقعد.",
+                  "ادفش من نص الرجل والكعب، والركب بنفس اتجاه أصابع الرجل.",
+                  "رجلين أعلى عالدعسة = أرداف أكتر، أوطى = فخد أمامي أكتر."
+                ],
+                "en": [
+                  "Go as deep as you can while your lower back stays glued to the seat.",
+                  "Push through mid-foot and heel, knees tracking over the toes.",
+                  "Feet higher on the plate = more glutes; lower = more quads."
+                ]
+              },
+              "avoid": {
+                "ar": ["تقفل الركبة فوق", "أسفل الضهر بيرتفع عن المقعد بالنزلة"],
+                "en": ["Locking the knees at the top", "Lower back lifting off the seat at the bottom"]
+              },
+              "videoQuery": "leg press machine how to",
+              "videoId": "p5dCqF7wWUw",
+              "alt": {
+                "name": { "ar": "دفّاش جالس", "en": "Seated leg press" },
+                "de": "Beinpresse sitzend",
+                "machine": "3030",
+                "setup": {
+                  "ar": "عدّل المقعد وزاوية المسند. نفس القواعد: عمق مع ضهر لازق، وبدون قفل الركبة.",
+                  "en": "Adjust seat and back angle. Same rules: depth with your back flat, no knee lockout."
+                },
+                "why": {
+                  "ar": "نفس الحركة على جهاز تاني إذا الأول مشغول.",
+                  "en": "Same movement on another machine when the first is busy."
+                },
+                "videoQuery": "seated leg press machine how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "mai-d3-glute",
+              "name": { "ar": "جهاز الأرداف", "en": "Glute machine" },
+              "de": "Gluteus-Maschine",
+              "sets": 3,
+              "reps": { "ar": "١٢–١٥ لكل رجل", "en": "12–15 per leg" },
+              "machine": "3005",
+              "setup": {
+                "ar": "عدّلي ارتفاع سندة الصدر، اسندي صدرك وامسكي المسكات، وحطي رجل عالدعسة. ادفشي لورا/لفوق من الكعب وارجعي ببطء.",
+                "en": "Adjust the chest pad height, lean on it and hold the handles, one foot on the plate. Push back/up through the heel and return slowly."
+              },
+              "coach": {
+                "ar": ["ادفشي بالكعب مو بأصابع الرجل.", "اعصري الأرداف فوق ثانية، ولا تقوّسي ضهرك.", "ابدئي بالرجل الأضعف."],
+                "en": [
+                  "Push through the heel, not the toes.",
+                  "Squeeze the glute for a second at the top without arching your back.",
+                  "Start with the weaker leg."
+                ]
+              },
+              "avoid": {
+                "ar": ["تقويس أسفل الضهر بآخر الحركة", "سرعة"],
+                "en": ["Arching the lower back at the top", "Rushing"]
+              },
+              "videoQuery": "glute kickback machine how to",
+              "videoId": "WhtxQnm4254",
+              "alt": {
+                "name": { "ar": "Hip Thrust على الجهاز", "en": "Hip thrust machine" },
+                "de": "Pure Kraft Booty Booster",
+                "machine": "4352",
+                "setup": {
+                  "ar": "ضهرك عالسندة والحزام/الرول فوق الحوض. ادفشي بالكعب لفوق لحد ما يصير الجسم خط مستقيم، اعصري ونزلي.",
+                  "en": "Back on the pad, roller over your hips. Drive through the heels until your body is straight, squeeze and lower."
+                },
+                "why": {
+                  "ar": "أقوى تمرين للأرداف – Gold's Krefeld فيه كمان Bootybuilder بالـ Functional.",
+                  "en": "The strongest glute builder – Gold's Krefeld also has a Bootybuilder in the functional area."
+                },
+                "videoQuery": "hip thrust machine how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "d3-leg-curl",
+              "name": { "ar": "رد خلفي", "en": "Leg curl" },
+              "de": "Beinbeuger sitzend",
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "machine": "3003",
+              "setup": {
+                "ar": "عدّل المسند (٧ درجات) لحتى تكون الركبة عند المحور. مخدة الرجل (٩ درجات) فوق الكعب من ورا، ونزّل مخدة الفخد لتثبّتك منيح.",
+                "en": "Set the backrest (7 positions) so your knee is at the pivot. Foot pad (9 positions) just above the heels, and lower the thigh pad to lock you in."
+              },
+              "coach": {
+                "ar": [
+                  "اخترنا الجالس لأن الدراسات (Maeo 2021) لقت إنه بيكبّر عضلة الفخد الخلفية أكتر من المنبطح – لأنه بيشتغلها وهي ممطوطة.",
+                  "اسحب لتحت لآخر نقطة، وارجع ببطء ٣ ثواني.",
+                  "اميل لقدام شوي من الورك – بيزيد المطّ."
+                ],
+                "en": [
+                  "We chose seated because research (Maeo 2021) found it grows the hamstrings more than lying curls – it trains them at a longer length.",
+                  "Curl all the way down, return slowly over 3 seconds.",
+                  "Lean forward slightly from the hips – it increases the stretch."
+                ]
+              },
+              "avoid": {
+                "ar": ["مخدة الفخد مرخية فبتتحرك", "ترجّع الوزن بسرعة"],
+                "en": ["Loose thigh pad letting you shift", "Letting the weight snap back"]
+              },
+              "videoQuery": "seated leg curl machine how to",
+              "videoId": "t9sTSr-JYSs",
+              "alt": {
+                "name": { "ar": "رد خلفي منبطح", "en": "Lying leg curl" },
+                "de": "Beinbeuger liegend",
+                "machine": "3002",
+                "setup": {
+                  "ar": "انبطح والركبة تحت المحور مباشرة، المخدة فوق الكعب. الحوض لازق بالمقعد.",
+                  "en": "Lie face down with the knee just below the pivot, pad above the heels. Keep your hips down."
+                },
+                "why": { "ar": "نفس العضلة إذا الجالس مشغول.", "en": "Same muscle if the seated one is busy." },
+                "videoQuery": "lying leg curl machine how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "mai-d3-abduction",
+              "name": { "ar": "فتح أجرين", "en": "Hip abduction" },
+              "de": "Abduktoren-Maschine",
+              "sets": 3,
+              "reps": { "ar": "١٥–٢٠", "en": "15–20" },
+              "machine": "3028",
+              "setup": {
+                "ar": "عدّلي منظم المدى (ROM) لحتى تبدئي بالرجلين قريبين. السندات عالركب من برا وضهرك عالمسند.",
+                "en": "Set the range-of-motion lever so you start with legs close together. Pads on the outside of your knees, back on the rest."
+              },
+              "coach": {
+                "ar": ["جرّبي تميلي لقدام شوي – بيشتغل الأرداف العلوية أكتر.", "وقفة ثانية بالفتحة، ورجعة بطيئة بدون ما يخبط الوزن."],
+                "en": [
+                  "Try leaning forward slightly – it hits the upper glutes more.",
+                  "Pause at the open position, return slowly without the stack touching."
+                ]
+              },
+              "avoid": {
+                "ar": ["ترجعي بسرعة والوزن بيخبط"],
+                "en": ["Snapping back and banging the stack"]
+              },
+              "videoQuery": "hip abduction machine how to",
+              "videoId": "OjI5OpV6IWA",
+              "alt": {
+                "name": { "ar": "فتح أجرين بالمطاط", "en": "Banded seated abduction" },
+                "de": "Abduktion mit Miniband",
+                "machine": null,
+                "equipment": { "ar": "مطاطة صغيرة (Miniband)", "en": "Miniband", "de": "Miniband" },
+                "setup": {
+                  "ar": "المطاطة فوق الركب، اقعدي عطرف المقعد وافتحي الركب لبرا ورجعي ببطء.",
+                  "en": "Band above the knees, sit on the edge of a bench and push the knees out, return slowly."
+                },
+                "why": {
+                  "ar": "Minibands موجودين بالـ Functional – ما في انتظار.",
+                  "en": "Minibands are in the functional area – no waiting."
+                },
+                "videoQuery": "seated banded hip abduction mini band",
+                "videoId": "evslMlzxhuU"
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "القوام والبطن", "en": "Posture + core" },
+          "exercises": [
+            {
+              "id": "mai-d2-back-extension",
+              "name": { "ar": "تمديد ضهر سفلي", "en": "Back extension" },
+              "de": "Rückenstrecker (Hyperextension)",
+              "sets": 3,
+              "reps": { "ar": "١٢–١٥", "en": "12–15" },
+              "note": {
+                "ar": "حركة بطيئة، لا تقوسي الضهر لورا زيادة. أهم تمرين للقوام.",
+                "en": "Slow movement, don't over-arch backwards. The most important exercise for posture."
+              },
+              "machine": null,
+              "equipment": { "ar": "مقعد تمديد الضهر ٤٥°", "en": "45° hyperextension bench", "de": "Hyperextension-Bank" },
+              "setup": {
+                "ar": "عدّلي السندة لتكون تحت عضمة الحوض مباشرة، وثبّتي الكعبين. انزلي وارجعي لحتى الجسم خط مستقيم.",
+                "en": "Set the pad just below your hip bones and lock your heels. Lower and come back up until your body is a straight line."
+              },
+              "coach": {
+                "ar": ["اطلعي بعصرة الأرداف، مو بتقويس الضهر.", "الإيدين عالصدر – لما يصير سهل، امسكي قرص صغير."],
+                "en": ["Come up by squeezing the glutes, not by arching the back.", "Arms across the chest – hold a small plate when it gets easy."]
+              },
+              "avoid": {
+                "ar": ["تطلعي أعلى من خط الجسم", "سرعة ونطّ"],
+                "en": ["Rising past a straight line", "Bouncing fast"]
+              },
+              "videoQuery": "back extension hyperextension proper form",
+              "videoId": "H8Swl1N-uis",
+              "alt": {
+                "name": { "ar": "جهاز تمديد الضهر", "en": "Lower back machine" },
+                "de": "Rückenstrecker",
+                "machine": "3007",
+                "setup": {
+                  "ar": "عدّلي سندة الضهر (٩ درجات) لتكون على نص الضهر، والرجلين عالدعسة. ادفشي لورا ببطء لحد ما يستقيم الجسم.",
+                  "en": "Set the back pad (9 positions) to mid-back, feet on the footrest. Push back slowly until upright."
+                },
+                "why": { "ar": "أسهل وأأمن إذا المقعد مشغول أو صعب عليكي.", "en": "Easier and safer if the bench is busy or too hard." },
+                "videoQuery": "lower back extension machine how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "d3-reverse-butterfly",
+              "name": { "ar": "فراشة عكسي", "en": "Reverse butterfly" },
+              "de": "Reverse Butterfly",
+              "reps": { "ar": "١٥", "en": "15" },
+              "machine": "3025",
+              "setup": {
+                "ar": "اقعد ووجهك للجهاز وصدرك عالسندة. المسكات بمستوى الكتف. فيه خيارين مسكة – المحايدة (الكف لجوا) أريح.",
+                "en": "Sit facing the machine with your chest on the pad. Handles at shoulder height. Two grip options – neutral (palms in) is more comfortable."
+              },
+              "coach": {
+                "ar": ["افتح لورا بالكوع، ولا تضم لوحين الكتف كتير – خلي الشغل عالكتف الخلفي.", "وقفة ثانية بالفتحة."],
+                "en": [
+                  "Open back with the elbows and don't over-squeeze the shoulder blades – keep it on the rear delts.",
+                  "Pause for a second at the back."
+                ]
+              },
+              "avoid": {
+                "ar": ["وزن تقيل وحركة قصيرة", "تشيل صدرك عن السندة"],
+                "en": ["Heavy weight with short reps", "Lifting your chest off the pad"]
+              },
+              "videoQuery": "reverse pec deck machine how to",
+              "videoId": "JL8nHvZcAK8",
+              "alt": {
+                "name": { "ar": "فتح عكسي بالكيبل", "en": "Cable reverse fly" },
+                "de": "Reverse Fly am Kabelzug",
+                "machine": "4004",
+                "setup": {
+                  "ar": "البكرتين بمستوى الكتف بدون مسكات (امسك الكيبل). كل إيد بتمسك الكيبل العكسي، وافتح لبرا.",
+                  "en": "Both pulleys at shoulder height, no handles (hold the cable). Cross your arms to grab the opposite cables and open out."
+                },
+                "why": { "ar": "نفس العضلة إذا الجهاز مشغول.", "en": "Same muscle when the machine is busy." },
+                "videoQuery": "cable reverse fly rear delt how to",
+                "videoId": "IloCYmYWayM"
+              }
+            },
+            {
+              "id": "mai-d3-pallof",
+              "name": { "ar": "بالوف برس", "en": "Pallof press" },
+              "de": "Pallof Press am Kabelzug",
+              "sets": 3,
+              "reps": { "ar": "١٠ لكل جهة", "en": "10 per side" },
+              "note": { "ar": "للبطن والخصر بدون ما تكبّر الخصر.", "en": "For abs and waist without thickening the waist." },
+              "machine": "4004",
+              "setup": {
+                "ar": "البكرة بمستوى الصدر مع مسكة وحدة. وقفي جنب الجهاز، المسكة عند صدرك، ومدّي إيديكي لقدام بدون ما يلف جسمك.",
+                "en": "Pulley at chest height with a single handle. Stand side-on, handle at your chest, and press straight out without letting your torso rotate."
+              },
+              "coach": {
+                "ar": ["كل ما بعدتي عن الجهاز صار أصعب.", "وقفي ثانيتين والإيدين ممدودين – قاومي اللفّة."],
+                "en": ["The further from the machine, the harder it gets.", "Hold 2 seconds with arms extended – resist the twist."]
+              },
+              "avoid": {
+                "ar": ["جسمك بيلف مع الكيبل", "الكتف بيطلع"],
+                "en": ["Torso rotating with the cable", "Shrugging"]
+              },
+              "videoQuery": "pallof press how to",
+              "videoId": "ma2OjgP5XDc",
+              "alt": {
+                "name": { "ar": "بالوف برس بالمطاط", "en": "Band Pallof press" },
+                "de": "Pallof Press mit Widerstandsband",
+                "machine": null,
+                "equipment": { "ar": "مطاطة طويلة", "en": "Long resistance band", "de": "Widerstandsband" },
+                "setup": {
+                  "ar": "اربطي المطاطة بعمود بمستوى الصدر. نفس الحركة: مدّي لقدام وقاومي اللفّة.",
+                  "en": "Anchor the band to a post at chest height. Same move: press out and resist the twist."
+                },
+                "why": { "ar": "إذا برج الكيبل مشغول.", "en": "When the cable tower is busy." },
+                "videoQuery": "resistance band pallof press",
+                "videoId": "y1fOBVtANdM"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "title": { "ar": "اليوم ٣ – كامل الجسم", "en": "Day 3 – Full body" },
+      "short": { "ar": "كامل الجسم", "en": "Full body" },
+      "de": "Ganzkörper",
+      "groups": [
+        {
+          "name": { "ar": "الأجرين والأرداف", "en": "Legs + glutes" },
+          "exercises": [
+            {
+              "id": "d3-squat",
+              "name": { "ar": "بطة", "en": "Squat" },
+              "de": "Kniebeuge",
+              "reps": { "ar": "٨–١٠", "en": "8–10" },
+              "note": { "ar": "حر أو على جهاز السميث (Multipresse).", "en": "Free or on the Smith machine (Multipresse)." },
+              "machine": null,
+              "equipment": { "ar": "بار حر أو جهاز سميث", "en": "Barbell rack or Smith machine", "de": "Power Rack / Multipresse" },
+              "setup": {
+                "ar": "البار عأعلى الضهر (مو عالرقبة)، الرجلين بعرض الكتف. انزل كأنك عم تقعد والركب باتجاه أصابع الرجل. بالسميث: الرجلين لقدام شوي.",
+                "en": "Bar on the upper back (not the neck), feet shoulder-width. Sit down and back, knees over the toes. On the Smith: feet slightly forward."
+              },
+              "coach": {
+                "ar": [
+                  "خد نفس عميق وشد البطن قبل كل نزلة.",
+                  "انزل لحد ما الفخد يوازي الأرض أو أعمق إذا الضهر بيضل مستقيم.",
+                  "إذا جديد عالبطة: ابدأ بالسميث أو الخيار B لحتى تتعلم الحركة."
+                ],
+                "en": [
+                  "Big breath and brace before every descent.",
+                  "Go to thighs parallel or deeper if your back stays neutral.",
+                  "New to squats? Start on the Smith or option B to learn the pattern."
+                ]
+              },
+              "avoid": {
+                "ar": ["الركب بتفوت لجوا", "الكعب بيرتفع عن الأرض"],
+                "en": ["Knees caving in", "Heels lifting off the floor"]
+              },
+              "videoQuery": "barbell squat proper form",
+              "videoId": "rrJIyZGlK8c",
+              "alt": {
+                "name": { "ar": "بطة بندولية (Pendulum)", "en": "Pendulum squat" },
+                "de": "Pure Kraft Pendulum Squat",
+                "machine": "4353N",
+                "setup": {
+                  "ar": "الكتف تحت المخدات، الرجلين بنص الدعسة. انزل لعمق كامل – الجهاز بيحمي ضهرك.",
+                  "en": "Shoulders under the pads, feet mid-plate. Go to full depth – the machine protects your back."
+                },
+                "why": {
+                  "ar": "عمق كامل وأمان أكتر من البار الحر – مثالي إذا البطة الحرة صعبة.",
+                  "en": "Full depth and more safety than a free barbell – ideal if free squats feel hard."
+                },
+                "videoQuery": "pendulum squat how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "mai-hip-thrust",
+              "name": { "ar": "Hip Thrust على الجهاز", "en": "Hip thrust (machine)" },
+              "de": "Pure Kraft Booty Booster",
+              "sets": 3,
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "note": {
+                "ar": "أهم تمرين للأرداف – أول تمرين وإنتي بكامل طاقتك.",
+                "en": "The key glute exercise – it goes first while you're fresh."
+              },
+              "machine": "4352",
+              "setup": {
+                "ar": "ضهرك عالسندة والحزام/الرول فوق الحوض. ادفشي بالكعب لفوق لحد ما يصير الجسم خط مستقيم، اعصري ونزلي.",
+                "en": "Back on the pad, roller over your hips. Drive through the heels until your body is straight, squeeze and lower."
+              },
+              "coach": {
+                "ar": [
+                  "الدقن لتحت والضلوع نازلة – الحركة من الورك مو من الضهر.",
+                  "وقفي ثانية فوق وإنتي عاصرة الأرداف.",
+                  "حطي رجليكي بحيث تكون الساق عمودية فوق."
+                ],
+                "en": [
+                  "Chin tucked, ribs down – the movement comes from the hips, not the lower back.",
+                  "Hold one second at the top with the glutes squeezed.",
+                  "Place your feet so your shins are vertical at the top."
+                ]
+              },
+              "avoid": {
+                "ar": ["تقويس الضهر فوق", "تدفشي بأصابع الرجل"],
+                "en": ["Arching the back at the top", "Pushing through the toes"]
+              },
+              "videoQuery": "hip thrust machine how to",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "Hip Thrust على السميث", "en": "Smith machine hip thrust" },
+                "de": "Hip Thrust an der Multipresse",
+                "machine": null,
+                "equipment": { "ar": "سميث + بنش", "en": "Smith machine + bench", "de": "Multipresse + Bank" },
+                "setup": {
+                  "ar": "أعلى ضهرك على طرف البنش والبار فوق الحوض مع مخدة. ادفشي بالكعب لفوق لحد ما يصير الجسم مستقيم.",
+                  "en": "Upper back on the bench edge, bar over your hips with a pad. Drive through your heels until your body is straight."
+                },
+                "why": { "ar": "نفس التمرين إذا الجهاز مشغول.", "en": "Same exercise when the machine is busy." },
+                "videoQuery": "smith machine hip thrust",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "d3-lying-leg-curl",
+              "name": { "ar": "رد خلفي منبطح", "en": "Lying leg curl" },
+              "de": "Beinbeuger liegend",
+              "sets": 3,
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "machine": "3002",
+              "setup": {
+                "ar": "انبطح والركبة تحت المحور مباشرة، المخدة فوق الكعب. الحوض لازق بالمقعد.",
+                "en": "Lie face down with the knee just below the pivot, pad above the heels. Keep your hips down."
+              },
+              "coach": {
+                "ar": ["اعصر فوق ثانية وارجع ببطء ٣ ثواني.", "خلّي الحوض لازق بالمقعد طول الوقت."],
+                "en": ["Squeeze for a second at the top, return slowly over 3 seconds.", "Keep your hips pressed into the pad the whole time."]
+              },
+              "avoid": {
+                "ar": ["ترفع الحوض لتساعد", "ترجّع الوزن بسرعة"],
+                "en": ["Lifting your hips to help", "Letting the weight snap back"]
+              },
+              "videoQuery": "lying leg curl machine how to",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "رد خلفي", "en": "Leg curl" },
+                "de": "Beinbeuger sitzend",
+                "machine": "3003",
+                "setup": {
+                  "ar": "عدّل المسند (٧ درجات) لحتى تكون الركبة عند المحور. مخدة الرجل (٩ درجات) فوق الكعب من ورا، ونزّل مخدة الفخد لتثبّتك منيح.",
+                  "en": "Set the backrest (7 positions) so your knee is at the pivot. Foot pad (9 positions) just above the heels, and lower the thigh pad to lock you in."
+                },
+                "why": { "ar": "إذا المنبطح مشغول.", "en": "When the lying one is busy." },
+                "videoQuery": "seated leg curl machine how to",
+                "videoId": "t9sTSr-JYSs"
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "الضهر والكتف", "en": "Back + shoulders" },
+          "exercises": [
+            {
+              "id": "d2-cable-row",
+              "name": { "ar": "سحب أرضي", "en": "Seated cable row" },
+              "de": "Rudern am Kabelzug",
+              "reps": { "ar": "١٢", "en": "12" },
+              "note": { "ar": "آخر تمرين ضهر.", "en": "Last back exercise." },
+              "machine": "4016",
+              "setup": {
+                "ar": "رجليك عالدعسة الكبيرة والركب مثنية شوي. مسكة V أو المسكة الواسعة. ضهرك مستقيم.",
+                "en": "Feet on the large footplate, knees slightly bent. V-handle or wide bar. Back straight."
+              },
+              "coach": {
+                "ar": [
+                  "اسحب لعند السرة، وافتح الصدر بالآخر.",
+                  "خلّي الكتف ينمطّ لقدام بالرجعة – بس ضهرك بيضل مستقيم.",
+                  "الجذع ثابت تقريباً – ميلة ١٠° بالكتير."
+                ],
+                "en": [
+                  "Row to your belly button and open the chest at the end.",
+                  "Let the shoulders reach forward on the return – spine stays neutral.",
+                  "Torso nearly still – 10° of lean at most."
+                ]
+              },
+              "avoid": {
+                "ar": ["تتمرجح لورا ولقدام", "تدوّر الضهر بالرجعة"],
+                "en": ["Rocking back and forth", "Rounding your back on the return"]
+              },
+              "videoQuery": "seated cable row how to",
+              "videoId": "vwHG9Jfu4sw",
+              "alt": {
+                "name": { "ar": "تجديف جالس بالأقراص", "en": "Plate-loaded seated row" },
+                "de": "Pure Kraft Rudermaschine sitzend Dual",
+                "machine": "4322",
+                "setup": {
+                  "ar": "عدّل سندة الصدر والمقعد، المسكات بتدور مع إيدك. اسحب لجنب الصدر السفلي.",
+                  "en": "Adjust chest pad and seat; the handles rotate freely. Row to the lower chest."
+                },
+                "why": {
+                  "ar": "مسنود من الصدر – أريح لأسفل الضهر بآخر التمرين.",
+                  "en": "Chest-supported – easier on the lower back at the end of the session."
+                },
+                "videoQuery": "seated row machine how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "d3-shoulder-press",
+              "name": { "ar": "همر كتف أمامي", "en": "Shoulder press (machine)" },
+              "de": "Schulterdrücken (Maschine)",
+              "reps": { "ar": "١٠–١٢", "en": "10–12" },
+              "machine": "3032",
+              "setup": {
+                "ar": "عدّل المقعد (٧ درجات) لحتى تكون المسكات بمستوى الكتف أو فوق بشوي. استعمل دعسة البداية، والضهر لازق.",
+                "en": "Set the seat (7 positions) so the handles are at or just above shoulder level. Use the start lever, back against the pad."
+              },
+              "coach": {
+                "ar": [
+                  "الكوعين تحت الإيدين بالضبط وشوي لقدام – مو فاتحين لبرا.",
+                  "انزل لحد ما تكون المسكات بمستوى الدقن.",
+                  "ادفش لفوق بدون ما تقفل الكوع عالآخر."
+                ],
+                "en": [
+                  "Elbows directly under the hands and slightly forward – not flared out.",
+                  "Lower until the handles reach chin level.",
+                  "Press up without slamming into lockout."
+                ]
+              },
+              "avoid": {
+                "ar": ["تقوّس أسفل الضهر", "الكتف بيطلع لعند الدينة"],
+                "en": ["Arching the lower back", "Shrugging the shoulders up"]
+              },
+              "videoQuery": "shoulder press machine how to",
+              "videoId": "3R14MnZbcpw",
+              "alt": {
+                "name": { "ar": "كبس كتف بالأقراص (Pure Kraft)", "en": "Plate-loaded shoulder press" },
+                "de": "Pure Kraft Schultermaschine Dual",
+                "machine": "4320",
+                "setup": {
+                  "ar": "نفس الضبط، وكل إيد لحالها. استعمل دعسة البداية.",
+                  "en": "Same setup, each arm independent. Use the start lever."
+                },
+                "why": { "ar": "نفس العضلة إذا الجهاز الأول مشغول.", "en": "Same muscle if the first machine is busy." },
+                "videoQuery": "plate loaded shoulder press machine how to",
+                "videoId": ""
+              }
+            },
+            {
+              "id": "d3-lateral-raise",
+              "name": { "ar": "دنبل جانبي", "en": "Lateral raise" },
+              "de": "Seitheben",
+              "reps": { "ar": "١٢–١٥", "en": "12–15" },
+              "note": {
+                "ar": "إذا في ماشين إلها أحسن وأحسن، وإذا لا بالدنابل.",
+                "en": "Even better on a machine if there is one, otherwise with dumbbells."
+              },
+              "machine": "3050",
+              "setup": {
+                "ar": "عدّل المقعد لحتى يكون الكتف عند محور الجهاز. المسكات بتتحرك لتلحق طول إيدك.",
+                "en": "Set the seat so your shoulders line up with the pivot. The handles move to fit your arm length."
+              },
+              "coach": {
+                "ar": [
+                  "قود الحركة بالكوع، مو بالإيد – تخيل إنك عم تدفش الحيط لبرا.",
+                  "اطلع لمستوى الكتف بس، ونزّل ببطء.",
+                  "هاد تمرين عدات عالية: لو ١٢ صاروا سهلين روح لـ ١٥ قبل ما تزيد وزن."
+                ],
+                "en": [
+                  "Lead with the elbows, not the hands – imagine pushing the walls out.",
+                  "Raise to shoulder height only, lower slowly.",
+                  "This one likes high reps: when 12 is easy, go to 15 before adding weight."
+                ]
+              },
+              "avoid": {
+                "ar": ["تهز كتافك لفوق (الرقبة بتشتغل)", "تتمرجح"],
+                "en": ["Shrugging (traps take over)", "Swinging"]
+              },
+              "videoQuery": "lateral raise machine how to",
+              "videoId": "NNAs8jx_zJI",
+              "alt": {
+                "name": { "ar": "رفع جانبي بالكيبل بإيد وحدة", "en": "Single-arm cable lateral raise" },
+                "de": "Seitheben am Kabelzug einarmig",
+                "machine": "4004",
+                "setup": {
+                  "ar": "البكرة لتحت، اوقف بجنب الجهاز وامسك الكيبل بالإيد البعيدة. ارفع لجنب لمستوى الكتف.",
+                  "en": "Pulley low, stand side-on and hold the cable in the far hand. Raise out to shoulder height."
+                },
+                "why": {
+                  "ar": "الكيبل بيعطي شد من أول الحركة – أحسن من الدنابل.",
+                  "en": "Cables load the very start of the movement – better than dumbbells."
+                },
+                "videoQuery": "single arm cable lateral raise how to",
+                "videoId": "J-6uEOkYAKM"
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "البطن", "en": "Core" },
+          "exercises": [
+            {
+              "id": "mai-side-plank",
+              "name": { "ar": "بلانك جانبي", "en": "Side plank" },
+              "de": "Seitstütz",
+              "sets": 3,
+              "reps": { "ar": "٣٠ s ث لكل جهة", "en": "30 s per side" },
+              "machine": null,
+              "equipment": { "ar": "فرشة", "en": "Mat", "de": "Matte" },
+              "setup": {
+                "ar": "تمددي على جنبك والكوع تحت الكتف تماماً. ارفعي الحوض لحد ما يصير الجسم خط مستقيم من الراس للرجلين.",
+                "en": "Lie on your side, elbow directly under your shoulder. Lift your hips until your body is a straight line from head to feet."
+              },
+              "coach": {
+                "ar": ["شدّي البطن والأرداف سوا.", "إذا صعب، ابدئي والركب مثنية عالأرض."],
+                "en": ["Brace your abs and glutes together.", "If it's too hard, start with your knees bent on the floor."]
+              },
+              "avoid": {
+                "ar": ["الحوض نازل لتحت", "الكتف هابط لجوا"],
+                "en": ["Hips sagging", "Shoulder collapsing"]
+              },
+              "videoQuery": "side plank proper form",
+              "videoId": "",
+              "alt": {
+                "name": { "ar": "بلانك جانبي عالركب", "en": "Side plank on knees" },
+                "de": "Seitstütz auf den Knien",
+                "machine": null,
+                "equipment": { "ar": "فرشة", "en": "Mat", "de": "Matte" },
+                "setup": { "ar": "نفس الوضعية بس الركب مثنية وعالأرض.", "en": "Same position with knees bent on the floor." },
+                "why": { "ar": "أسهل لحتى تقوى عضلاتك.", "en": "Easier while you build strength." },
+                "videoQuery": "side plank on knees",
+                "videoId": ""
+              }
+            }
+          ]
+        },
+        {
+          "name": { "ar": "كارديو", "en": "Cardio" },
+          "exercises": [
+            {
+              "id": "mai-d1-treadmill",
+              "name": { "ar": "مشي على مشاية مائلة", "en": "Incline treadmill walk" },
+              "de": "Laufband mit Steigung",
+              "sets": 1,
+              "reps": { "ar": "١٥–٢٠ دقيقة", "en": "15–20 min" },
+              "note": { "ar": "بآخر التمرين – بيساعد بالتنشيف.", "en": "At the end of the workout – helps with fat loss." },
+              "machine": null,
+              "equipment": { "ar": "مشاية (Precor / Matrix)", "en": "Treadmill (Precor / Matrix)", "de": "Laufband" },
+              "setup": {
+                "ar": "ارفعي الميلان (Steigung) لـ ٨–١٢٪ وامشي ٤.٥–٥.٥ كم/س بدون ما تمسكي الدرابزين.",
+                "en": "Set the incline (Steigung) to 8–12% and walk 4.5–5.5 km/h without holding the rails."
+              },
+              "coach": {
+                "ar": ["لازم تقدري تحكي جمل قصيرة – هاد الجهد الصح لحرق الدهون.", "إذا مسكتي الدرابزين، خففي الميلان بدل ما تتعلقي."],
+                "en": [
+                  "You should be able to speak in short sentences – that's the right effort for fat burning.",
+                  "If you need the rails, lower the incline instead of hanging on."
+                ]
+              },
+              "avoid": {
+                "ar": ["تتعلقي بالدرابزين", "سرعة عالية مع ميلان عالي من أول دقيقة"],
+                "en": ["Hanging on the rails", "High speed and high incline from minute one"]
+              },
+              "videoQuery": "incline treadmill walking",
+              "videoId": "MJ1Jdu1QTUk",
+              "alt": {
+                "name": { "ar": "جهاز الدرج (Stairmaster)", "en": "Stair climber" },
+                "de": "Stairmaster / Treppensteiger",
+                "machine": null,
+                "equipment": { "ar": "جهاز الدرج", "en": "Stair climber", "de": "Stairmaster" },
+                "setup": {
+                  "ar": "ابدئي بسرعة بطيئة (مستوى ٤–٦)، اطلعي بكامل الرجل والجسم مستقيم.",
+                  "en": "Start slow (level 4–6), step with your whole foot and stay upright."
+                },
+                "why": {
+                  "ar": "Gold's Krefeld فيه Stairmaster وClimb Mill – نفس الهدف وشغل أكتر للأرداف.",
+                  "en": "Gold's Krefeld has Stairmaster and Climb Mill – same goal, more glute work."
+                },
+                "videoQuery": "stairmaster how to use proper form",
+                "videoId": "GMc8fUksKpY"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

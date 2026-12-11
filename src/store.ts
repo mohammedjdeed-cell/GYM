@@ -26,6 +26,7 @@ import {
   nextDue,
   parseKey,
   weekOf,
+  withWeekdays,
   type Done,
   type Sched,
 } from './schedule'
@@ -394,7 +395,14 @@ export function moveSession(orig: string, to: string | 'off' | null, alsoPartner
   writeSchedule(next)
 }
 
-export function updateSched(profile: ProfileKey, patch: Partial<Pick<Sched, 'since' | 'price'>>) {
+/** Changes one person's training weekdays from today on; past weeks keep the days they had. */
+export function setWeekdays(profile: ProfileKey, wd: number[]) {
+  if (!wd.length) return
+  const s = state.schedule[profile]
+  updateSched(profile, { days: withWeekdays(s, wd, dateKey(new Date())) })
+}
+
+export function updateSched(profile: ProfileKey, patch: Partial<Pick<Sched, 'since' | 'price' | 'days'>>) {
   writeSchedule({
     ...state.schedule,
     [profile]: { ...state.schedule[profile], ...patch, updatedAt: Date.now() },
@@ -627,7 +635,7 @@ export function desiredEvents(): {
 
   const desired: Desired[] = []
   for (const x of slots) {
-    const day = getDay(x.dayId)
+    const day = getDay(x.dayId, profile)
     const name = `${day.short[lang]}`
     const money = euro(per(x.date), lang)
     let b: EventBody
@@ -655,7 +663,7 @@ export function desiredEvents(): {
   }
   for (const date of extras) {
     const s = mine.find((x) => x.date === date)
-    const day = getDay(s?.dayId ?? 'd1')
+    const day = getDay(s?.dayId ?? 'd1', profile)
     desired.push({
       id: eventId('e', idx, date),
       date,

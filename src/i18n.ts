@@ -3,7 +3,7 @@ import type { Lang } from './data/plan'
 /** [Arabic (Syrian dialect), English] */
 const dict = {
   appName: ['برنامج الجيم', 'Gym Plan'],
-  appSub: ['٣ أيام بالأسبوع · Gold\'s Gym', '3 days a week · Gold\'s Gym'],
+  appSub: ['{n} أيام بالأسبوع · Gold\'s Gym', '{n} days a week · Gold\'s Gym'],
   navHome: ['الرئيسية', 'Home'],
   navWeek: ['الأسبوع', 'Week'],
   navWorkout: ['التمرين', 'Workout'],
@@ -212,6 +212,7 @@ const dict = {
   legendMissed: ['فاتك', 'Missed'],
   legendPlanned: ['مخطط', 'Planned'],
   membership: ['الاشتراك', 'Membership'],
+  trainDaysHint: ['أيام الجيم بالأسبوع. التغيير بيبدأ من اليوم – الأسابيع الماضية بتضل متل ما هي.', 'Your gym days each week. Changes start today – past weeks stay as they were.'],
   fee: ['الاشتراك الشهري (€)', 'Monthly fee (€)'],
   since: ['بلّشت الاشتراك من', 'Member since'],
   sinceHint: ['التمارين المخططة قبل هالتاريخ ما بتنحسب.', 'Planned sessions before this date are not counted.'],

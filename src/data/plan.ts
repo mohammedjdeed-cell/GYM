@@ -49,38 +49,39 @@ export interface Exercise extends Variant {
 export interface Group {
   name: L
   exercises: Exercise[]
-  maiOnly?: boolean
-  note?: L
 }
 
 export interface Day {
   id: DayId
-  /** JS weekday: 1 = Monday … 5 = Friday */
-  weekday: number
   title: L
   short: L
   de: string
   groups: Group[]
-  maiExtras: Exercise[]
-  maiSwap?: { replace: string; with: string; note: L }
 }
 
 interface PlanData {
   defaults: { sets: number; reps: L }
   machines: Record<string, Machine>
+  /** Mohammed's programme */
   days: Day[]
-  maiExtrasNote: L
+  /** Mai's own programme – same day ids (d1–d3), different workouts */
+  maiDays: Day[]
 }
 
 export const plan = raw as unknown as PlanData
-export const DAY_IDS: DayId[] = plan.days.map((d) => d.id)
+export const DAY_IDS: DayId[] = ['d1', 'd2', 'd3']
 
 export const PROFILES: Record<ProfileKey, L> = {
   mohammed: { ar: 'محمد', en: 'Mohammed' },
   mai: { ar: 'مي', en: 'Mai' },
 }
 
-export const getDay = (id: string): Day => plan.days.find((d) => d.id === id) ?? plan.days[0]
+/** The three workouts of one person's programme. */
+export const programOf = (profile: ProfileKey): Day[] => (profile === 'mai' ? plan.maiDays : plan.days)
+export const getDay = (id: string, profile: ProfileKey): Day => {
+  const days = programOf(profile)
+  return days.find((d) => d.id === id) ?? days[0]
+}
 export const setsOf = (ex: Exercise) => ex.sets ?? plan.defaults.sets
 export const repsOf = (ex: Exercise) => ex.reps ?? plan.defaults.reps
 export const machineOf = (v: Variant): Machine | null => (v.machine ? (plan.machines[v.machine] ?? null) : null)
@@ -95,28 +96,7 @@ export function videosOf(v: Variant): { kind: 'gym80' | 'howto'; id: string }[] 
   return list
 }
 
-const allMaiExtras = plan.days.flatMap((d) => d.maiExtras)
-
-/** The groups one profile sees for a day. Mohammed never gets Mai's extras or swaps. */
-export function groupsFor(day: Day, profile: ProfileKey): Group[] {
-  if (profile !== 'mai') return day.groups
-  const swap = day.maiSwap
-  const swapIn = swap ? allMaiExtras.find((e) => e.id === swap.with) : undefined
-  const groups: Group[] = day.groups.map((g) => ({
-    ...g,
-    exercises: g.exercises.map((e) => (swap && swapIn && e.id === swap.replace ? swapIn : e)),
-  }))
-  groups.push({
-    name: { ar: 'إضافات لمي فقط', en: 'Extras for Mai only' },
-    exercises: day.maiExtras,
-    maiOnly: true,
-    note: {
-      ar: [swap?.note.ar, plan.maiExtrasNote.ar].filter(Boolean).join(' '),
-      en: [swap?.note.en, plan.maiExtrasNote.en].filter(Boolean).join(' '),
-    },
-  })
-  return groups
-}
+export const groupsFor = (day: Day, _profile?: ProfileKey): Group[] => day.groups
 
 export const exercisesFor = (day: Day, profile: ProfileKey) =>
   groupsFor(day, profile).flatMap((g) => g.exercises)

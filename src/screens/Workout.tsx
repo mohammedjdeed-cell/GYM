@@ -58,7 +58,7 @@ export function Workout({ dayId }: { dayId: DayId }) {
   const t = useT()
   const { lang, profile, rest } = settings
   const weightOn = settings.weight[profile]
-  const day = getDay(dayId)
+  const day = getDay(dayId, profile)
   const items: Item[] = groupsFor(day, profile).flatMap((g) =>
     g.exercises.map((ex, i) => ({ ex, group: g, first: i === 0 })),
   )
@@ -178,7 +178,7 @@ export function Workout({ dayId }: { dayId: DayId }) {
     const v: Variant = useB && ex.alt ? ex.alt : ex
     const m = machineOf(v)
     const badge = n > 1 ? `${num(n, lang)} × ${repsOf(ex)[lang]}` : repsOf(ex)[lang]
-    const orange = ex.optional || group.maiOnly
+    const orange = ex.optional
     const last = exerciseLast(sessions, profile, ex.id)
     const target = next === -1 ? n - 1 : next
     const kg = weightOn ? shownKg(ex, target) : null
@@ -196,7 +196,7 @@ export function Workout({ dayId }: { dayId: DayId }) {
         >
           <MachinePhoto ex={v} className="h-[28dvh] min-h-40 w-full" />
           <span className="absolute start-3 top-3 rounded-full bg-black/65 px-3 py-1 text-xs font-bold text-white backdrop-blur">
-            {group.maiOnly ? `♀ ${t('maiExtra')}` : group.name[lang]} · {num(i + 1, lang)}/{num(items.length, lang)}
+            {group.name[lang]} · {num(i + 1, lang)}/{num(items.length, lang)}
           </span>
           {m && (
             <span dir="ltr" className="absolute bottom-3 start-3 rounded-full bg-black/65 px-3 py-1 text-xs font-bold text-white backdrop-blur">
@@ -237,11 +237,6 @@ export function Workout({ dayId }: { dayId: DayId }) {
               <p className="mt-1 px-1 text-xs text-muted">{t('optionBHint')}</p>
             )}
           </div>
-        )}
-        {group.maiOnly && it.first && group.note && (
-          <p className="mt-3 rounded-2xl border-2 border-dashed border-warn p-3 text-[.92rem] text-muted">
-            <Rich text={group.note[lang]} />
-          </p>
         )}
         {ex.note && (
           <p className="mt-3 rounded-2xl bg-surface2 p-3 text-[.95rem] leading-relaxed text-muted">
@@ -550,7 +545,7 @@ export function Workout({ dayId }: { dayId: DayId }) {
             {items.map((it, i) => (
               <li key={it.ex.id}>
                 {it.first && (
-                  <div className={`mb-1 mt-3 px-1 text-xs font-bold ${it.group.maiOnly ? 'text-warn' : 'text-muted'}`}>
+                  <div className={`mb-1 mt-3 px-1 text-xs font-bold text-muted`}>
                     {it.group.name[lang]}
                   </div>
                 )}

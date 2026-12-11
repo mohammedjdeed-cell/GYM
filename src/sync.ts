@@ -58,6 +58,12 @@ export async function syncAll(household: string, dirty: Session[], settings: Set
       moves: (r.moves ?? {}) as Record<string, string>,
       since: String(r.since ?? ''),
       price: Number(r.price ?? 30),
+      days: Array.isArray(r.days)
+        ? (r.days as { from?: unknown; wd?: unknown }[]).map((x) => ({
+            from: String(x.from ?? ''),
+            wd: Array.isArray(x.wd) ? x.wd.map(Number) : [],
+          }))
+        : [],
       updatedAt: Number(r.updatedAt ?? 0),
     }
   }
@@ -78,7 +84,7 @@ export async function syncAll(household: string, dirty: Session[], settings: Set
     const rs = schedules[key]
     const ls = schedule[key]
     if (!rs || ls.updatedAt > rs.updatedAt) {
-      batch.set(fs.doc(db, `${base}/schedule/${key}`), { ...ls })
+      batch.set(fs.doc(db, `${base}/schedule/${key}`), { ...ls, days: ls.days ?? [] })
       writes++
     }
   }

@@ -1,6 +1,13 @@
-// The training calendar: the default plan (Day 1 Mon, Day 2 Wed, Day 3 Fri) plus per-person
-// moves ("this Thursday's session happens on Monday instead"), attendance and money.
-import { DAY_IDS, plan, type DayId } from './data/plan'
+// The training calendar: each person's training weekdays (set in Settings, Mon/Wed/Fri until then)
+// plus per-person moves ("this Thursday's session happens on Monday instead"), attendance and money.
+import { DAY_IDS, type DayId } from './data/plan'
+
+/** Training weekdays from a date on (JS weekdays: 0 = Sunday … 6 = Saturday). */
+export interface WeekdayRule {
+  from: string
+  wd: number[]
+}
+export const DEFAULT_WEEKDAYS = [1, 3, 5]
 
 export interface Sched {
   /** original planned date → new date in the same week, or 'off' for a skipped session */
@@ -9,7 +16,22 @@ export interface Sched {
   since: string
   /** monthly fee in euros */
   price: number
+  /** training weekdays over time, oldest first; empty = Mon/Wed/Fri */
+  days?: WeekdayRule[]
   updatedAt: number
+}
+
+/** The training weekdays that apply on a date. */
+export function weekdaysOn(s: Sched, k: string): number[] {
+  let wd = DEFAULT_WEEKDAYS
+  for (const r of s.days ?? []) if (r.from <= k) wd = r.wd
+  return wd
+}
+
+/** The weekday rules after changing the training days from `today` on. */
+export function withWeekdays(s: Sched, wd: number[], today: string): WeekdayRule[] {
+  const keep = (s.days ?? []).filter((r) => r.from < today)
+  return [...keep, { from: today, wd: [...wd].sort((a, b) => ((a + 6) % 7) - ((b + 6) % 7)) }]
 }
 
 export interface Slot {
@@ -50,15 +72,16 @@ export const weekOf = (k: string) => {
 /** Planned sessions of one week (Monday key), after moves. */
 export function weekSlots(s: Sched, monday: string): Slot[] {
   const out: Slot[] = []
-  for (const day of plan.days) {
-    const orig = addDays(monday, (day.weekday + 6) % 7)
-    if (orig < s.since) continue
+  for (let i = 0; i < 7; i++) {
+    const orig = addDays(monday, i)
+    if (orig < s.since || !weekdaysOn(s, orig).includes(parseKey(orig).getDay())) continue
     const m = s.moves[orig]
     const skipped = m === 'off'
     out.push({
       orig,
       date: skipped || !m ? orig : m,
-      dayId: day.id,
+      // the real workout is filled in by labelSlots (the plan is a rotation)
+      dayId: DAY_IDS[out.length % DAY_IDS.length],
       moved: !skipped && !!m && m !== orig,
       skipped,
     })
@@ -170,5 +193,6 @@ export const defaultSched = (since: string): Sched => ({
   moves: {},
   since,
   price: 30,
+  days: [],
   updatedAt: 0,
 })

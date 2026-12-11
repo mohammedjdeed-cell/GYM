@@ -3,6 +3,7 @@ import { locale, num } from '../i18n'
 import {
   connectCalendar,
   pendingCount,
+  setWeekdays,
   setWeightLogging,
   signOut,
   syncNow,
@@ -13,6 +14,10 @@ import {
 } from '../store'
 import { Card, Segmented, Toggle } from '../components/ui'
 import { calErrorText } from '../components/CalendarChip'
+import { dateKey, weekdaysOn } from '../schedule'
+
+/** Monday first, as the week view shows it (JS weekdays: 0 = Sunday). */
+const WEEK = [1, 2, 3, 4, 5, 6, 0]
 
 export function Settings() {
   const { settings, sessions, sync, auth, cal, schedule } = useStore()
@@ -20,6 +25,8 @@ export function Settings() {
   const { lang, profile } = settings
   const pending = pendingCount(sessions)
   const sched = schedule[profile]
+  const myDays = weekdaysOn(sched, dateKey(new Date()))
+  const wdShort = new Intl.DateTimeFormat(locale(lang), { weekday: 'short' })
   const time = (at: number) => new Intl.DateTimeFormat(locale(lang), { timeStyle: 'short' }).format(at)
 
   return (
@@ -87,6 +94,28 @@ export function Settings() {
             <p className="mt-1 text-xs text-muted">{t('calTokenNote')}</p>
           </>
         )}
+      </Card>
+
+      <Card className="mb-3">
+        <h3 className="font-bold">{t('trainingDays')}</h3>
+        <p className="mb-2 text-sm text-muted">{t('trainDaysHint')}</p>
+        <div className="grid grid-cols-7 gap-1.5" data-testid="train-days">
+          {WEEK.map((w) => {
+            const on = myDays.includes(w)
+            return (
+              <button
+                key={w}
+                data-testid={`wd-${w}`}
+                aria-pressed={on}
+                disabled={on && myDays.length === 1}
+                onClick={() => setWeekdays(profile, on ? myDays.filter((x) => x !== w) : [...myDays, w])}
+                className={`min-h-12 rounded-xl text-sm font-extrabold ${on ? 'bg-accent text-onaccent' : 'bg-surface2 text-muted'}`}
+              >
+                {wdShort.format(new Date(2024, 0, w === 0 ? 7 : w))}
+              </button>
+            )
+          })}
+        </div>
       </Card>
 
       <Card className="mb-3">

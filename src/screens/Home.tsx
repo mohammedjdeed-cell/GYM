@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { DAY_IDS, PROFILES, exercisesFor, getDay, machineOf, plan, setsOf, type Exercise } from '../data/plan'
+import { DAY_IDS, PROFILES, exercisesFor, getDay, machineOf, programOf, setsOf, type Exercise } from '../data/plan'
 import { locale, num } from '../i18n'
 import {
   dateKey,
@@ -15,7 +15,7 @@ import {
   weekStart,
   weekStreak,
 } from '../store'
-import { addDays, attendance, weekOf } from '../schedule'
+import { addDays, attendance, weekOf, weekdaysOn } from '../schedule'
 import { machinePhotoUrl } from '../components/ExerciseSheets'
 import { HeaderButtons } from '../components/HeaderButtons'
 import { CalendarChip } from '../components/CalendarChip'
@@ -46,10 +46,11 @@ export function Home() {
   const week = thisWeek(sessions, profile, now)
   const doneDays = new Set(week.map((s) => s.dayId))
   const doneDates = new Set(week.map((s) => s.date))
-  const weekCount = Math.min(3, doneDays.size)
+  const weekPlanned = slots.filter((x) => !x.skipped).length
+  const weekCount = Math.min(weekPlanned, doneDates.size)
   const inProgress = DAY_IDS.find((d) => draftSetsDone(drafts[draftKey(profile, d)]) > 0)
   const dayId = inProgress ?? suggestedDay(sessions, profile, schedule[profile], now)
-  const day = getDay(dayId)
+  const day = getDay(dayId, profile)
   const exs = exercisesFor(day, profile)
   const totalSets = exs.reduce((n, e) => n + setsOf(e), 0)
   const draftDone = draftSetsDone(drafts[draftKey(profile, dayId)])
@@ -59,14 +60,13 @@ export function Home() {
 
   const ws = weekStart(now)
   const wdNarrow = new Intl.DateTimeFormat(locale(lang), { weekday: 'narrow' })
-  const wdLong = new Intl.DateTimeFormat(locale(lang), { weekday: 'long' })
 
   return (
     <>
       <header className="flex items-center justify-between gap-3">
         <div className="min-w-0">
           <h1 className="truncate text-2xl font-extrabold">{t('hello', { name: PROFILES[profile][lang] })}</h1>
-          <p className="text-sm text-muted">{t('appSub')}</p>
+          <p className="text-sm text-muted">{t('appSub', { n: weekdaysOn(schedule[profile], dateKey(now)).length })}</p>
         </div>
         <HeaderButtons />
       </header>
@@ -123,7 +123,7 @@ export function Home() {
         <div className="flex items-center justify-between">
           <h3 className="font-extrabold">{t('weekTitle')}</h3>
           <span data-testid="week-count" className="text-sm font-bold text-muted">
-            {t('sessionsOf', { a: weekCount, b: 3 })}
+            {t('sessionsOf', { a: weekCount, b: weekPlanned })}
           </span>
         </div>
         <div className="mt-3 grid grid-cols-7 gap-1 text-center">
@@ -186,7 +186,7 @@ export function Home() {
 
       <h3 className="mb-2 mt-6 px-1 font-extrabold">{t('trainingDays')}</h3>
       <div className="no-scrollbar -mx-4 flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto px-4 pb-2">
-        {plan.days.map((d, i) => {
+        {programOf(profile).map((d, i) => {
           const isDone = doneDays.has(d.id)
           return (
             <a
@@ -210,7 +210,7 @@ export function Home() {
               <div className="mt-2 text-lg font-extrabold">{d.short[lang]}</div>
               <De className="text-xs">{d.de}</De>
               <div className="mt-1 text-sm text-muted">
-                {t('exercisesN', { n: exercisesFor(d, profile).length })} · {wdLong.format(new Date(2024, 0, d.weekday))}
+                {t('exercisesN', { n: exercisesFor(d, profile).length })} · {t('setsN', { n: exercisesFor(d, profile).reduce((n, e) => n + setsOf(e), 0) })}
               </div>
             </a>
           )

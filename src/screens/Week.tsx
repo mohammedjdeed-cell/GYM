@@ -56,7 +56,9 @@ function MoveSheet({ slot, onClose }: { slot: SlotInfo; onClose: () => void }) {
   const t = useT()
   const { lang, profile } = settings
   const partner = partnerOf(profile)
-  const [both, setBoth] = useState(true)
+  // only offer to move the partner's session when they train on that day too
+  const partnerHas = weekSlots(schedule[partner], weekOf(slot.orig)).some((x) => x.orig === slot.orig)
+  const [both, setBoth] = useState(partnerHas)
   const today = dateKey(new Date())
   const wk = weekOf(slot.orig)
   const taken = new Set(
@@ -65,10 +67,10 @@ function MoveSheet({ slot, onClose }: { slot: SlotInfo; onClose: () => void }) {
       .map((x) => x.date),
   )
   const wd = new Intl.DateTimeFormat(locale(lang), { weekday: 'short' })
-  const day = getDay(slot.dayId)
+  const day = getDay(slot.dayId, profile)
   const done = (to: string | 'off' | null) => {
     haptic(15)
-    moveSession(slot.orig, to, both)
+    moveSession(slot.orig, to, both && partnerHas)
     // straight from the tap: update Google Calendar now (asks Google once if the hourly permission ran out)
     if (settings.calendar) void connectCalendar()
     onClose()
@@ -101,10 +103,12 @@ function MoveSheet({ slot, onClose }: { slot: SlotInfo; onClose: () => void }) {
           )
         })}
       </div>
-      <div className="mt-3 flex items-center justify-between rounded-2xl bg-surface2 px-3">
-        <span className="text-sm font-bold">{t('alsoPartner', { n: PROFILES[partner][lang] })}</span>
-        <Toggle on={both} onChange={setBoth} label={t('alsoPartner', { n: PROFILES[partner][lang] })} />
-      </div>
+      {partnerHas && (
+        <div className="mt-3 flex items-center justify-between rounded-2xl bg-surface2 px-3">
+          <span className="text-sm font-bold">{t('alsoPartner', { n: PROFILES[partner][lang] })}</span>
+          <Toggle on={both} onChange={setBoth} label={t('alsoPartner', { n: PROFILES[partner][lang] })} />
+        </div>
+      )}
       <div className="mt-3 grid grid-cols-2 gap-2">
         <button data-testid="move-skip" onClick={() => done('off')} className="min-h-14 rounded-2xl border border-line font-bold">
           {t('skipOnce')}
@@ -163,7 +167,7 @@ function Agenda() {
             <div key={start} className="mt-3">
               <h3 className="mb-1 text-xs font-extrabold uppercase tracking-wide text-muted">{t(label)}</h3>
               {rows.map((x) => {
-                const day = getDay(x.dayId)
+                const day = getDay(x.dayId, profile)
                 const st = STATUS[x.status]
                 const canMove = weekOf(x.orig) >= wk && x.status !== 'done' && addDays(weekOf(x.orig), 6) >= today
                 return (

@@ -158,7 +158,7 @@ export function History() {
         return (
           <Card key={s.id} className="mb-2 flex items-center gap-3 !py-3">
             <div className="min-w-0 flex-1" data-testid="session">
-              <div className="font-bold">{getDay(s.dayId).title[lang]}</div>
+              <div className="font-bold">{getDay(s.dayId, s.profile).title[lang]}</div>
               <div className="text-sm text-muted">
                 {new Intl.DateTimeFormat(loc, { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(s.finishedAt))}
                 {' · '}
