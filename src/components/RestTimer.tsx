@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { num } from '../i18n'
 import { useStore, useT } from '../store'
 import { Ring, haptic } from './ui'
-import { clearRestOver, showRestOver } from '../notify'
+import { cancelRestOver, clearRestOver, scheduleRestOver, showRestOver } from '../notify'
 
 function beep() {
   try {
@@ -52,6 +52,8 @@ export function RestTimer({ endAt, total, next, onAdjust, onDone }: {
   // a timeout at the exact end, so the notification fires even when the screen is off and the
   // interval above is throttled; in the foreground the beep below is enough
   useEffect(() => {
+    // the server push is what arrives when the phone has frozen the app
+    void scheduleRestOver(endAt, t('restOver'), next)
     const id = setTimeout(() => {
       if (document.visibilityState !== 'visible') void showRestOver(t('restOver'), next)
     }, Math.max(0, endAt - Date.now()))
@@ -64,7 +66,7 @@ export function RestTimer({ endAt, total, next, onAdjust, onDone }: {
     document.addEventListener('visibilitychange', back)
     return () => {
       document.removeEventListener('visibilitychange', back)
-      void clearRestOver()
+      void cancelRestOver()
     }
   }, [])
 
