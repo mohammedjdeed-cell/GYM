@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { num } from '../i18n'
 import { useStore, useT } from '../store'
 import { Ring, haptic } from './ui'
+import { clearRestOver, showRestOver } from '../notify'
 
 function beep() {
   try {
@@ -46,6 +47,25 @@ export function RestTimer({ endAt, total, next, onAdjust, onDone }: {
   useEffect(() => {
     const id = setInterval(() => setNow(Date.now()), 250)
     return () => clearInterval(id)
+  }, [])
+
+  // a timeout at the exact end, so the notification fires even when the screen is off and the
+  // interval above is throttled; in the foreground the beep below is enough
+  useEffect(() => {
+    const id = setTimeout(() => {
+      if (document.visibilityState !== 'visible') void showRestOver(t('restOver'), next)
+    }, Math.max(0, endAt - Date.now()))
+    return () => clearTimeout(id)
+  }, [endAt])
+
+  // skipped, dismissed or back in the app: the notification has done its job
+  useEffect(() => {
+    const back = () => document.visibilityState === 'visible' && void clearRestOver()
+    document.addEventListener('visibilitychange', back)
+    return () => {
+      document.removeEventListener('visibilitychange', back)
+      void clearRestOver()
+    }
   }, [])
 
   useEffect(() => {

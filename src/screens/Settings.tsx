@@ -15,6 +15,8 @@ import {
 import { Card, Segmented, Toggle } from '../components/ui'
 import { calErrorText } from '../components/CalendarChip'
 import { dateKey, weekdaysOn } from '../schedule'
+import { useState } from 'react'
+import { askNotify, notifyState } from '../notify'
 
 /** Monday first, as the week view shows it (JS weekdays: 0 = Sunday). */
 const WEEK = [1, 2, 3, 4, 5, 6, 0]
@@ -26,6 +28,7 @@ export function Settings() {
   const pending = pendingCount(sessions)
   const sched = schedule[profile]
   const myDays = weekdaysOn(sched, dateKey(new Date()))
+  const [notify, setNotify] = useState(notifyState())
   const wdShort = new Intl.DateTimeFormat(locale(lang), { weekday: 'short' })
   const time = (at: number) => new Intl.DateTimeFormat(locale(lang), { timeStyle: 'short' }).format(at)
 
@@ -176,6 +179,19 @@ export function Settings() {
             { value: 120, label: `${num(120, lang)} ${t('sec')}` },
           ]}
         />
+        {notify === 'default' ? (
+          <button
+            data-testid="notify-ask"
+            onClick={() => void askNotify().then(setNotify)}
+            className="mt-3 min-h-12 w-full rounded-xl border border-line font-bold"
+          >
+            {t('notifyAsk')}
+          </button>
+        ) : (
+          <p className="mt-2 text-sm text-muted" data-testid="notify-state">
+            {t(notify === 'granted' ? 'notifyOn' : notify === 'denied' ? 'notifyDenied' : 'notifyNone')}
+          </p>
+        )}
       </Card>
 
       <Card className="mb-3">

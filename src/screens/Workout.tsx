@@ -16,6 +16,7 @@ import {
 } from '../store'
 import { MachinePhoto, MachineSheet, VideoSheet } from '../components/ExerciseSheets'
 import { RestTimer } from '../components/RestTimer'
+import { askNotify } from '../notify'
 import { Sheet } from '../components/Sheet'
 import { De, Icon, Rich, Ring, Segmented, haptic } from '../components/ui'
 
@@ -131,7 +132,11 @@ export function Workout({ dayId }: { dayId: DayId }) {
       if (kg != null) setKg(dayId, it.ex.id, i, n, kg)
     }
     const allDone = done + 1 >= total
-    if (rest > 0 && !allDone) setTimer({ endAt: Date.now() + rest * 1000, total: rest })
+    if (rest > 0 && !allDone) {
+      setTimer({ endAt: Date.now() + rest * 1000, total: rest })
+      // first rest ever: Android asks once whether the app may notify when rest is over
+      void askNotify()
+    }
     if (before + 1 >= n) setTimeout(() => go(idxRef.current + 1), 650)
   }
 
